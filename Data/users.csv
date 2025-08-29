@@ -1,0 +1,1001 @@
+user_id,name,date_of_birth,age,Address,Region,dropoff_YesNo,cost_eu
+ID245812,Tyler Villegas,2007-08-22,18,"145 Shepard Union, Rabat, Malta",Malta,No,70.76
+ID260621,William Young,2007-08-14,18,"108 Flores Shore, Rabat, Malta",Malta,Yes,150.38
+ID788163,Shari Roach,2007-08-12,18,"101 Jonathan Ramp, Rabat, Malta",Malta,No,96.9
+ID738835,Sara Reyes,2007-08-05,18,"157 Jennifer Trail, Mdina, Malta",Malta,No,116.33
+ID631130,Brandon Owens,2007-07-24,18,"7 Julia Avenue, Mdina, Malta",Malta,No,90.71
+ID377732,Matthew Rivera,2007-07-18,18,"63 Hannah Pike, Mosta, Malta",Malta,No,78.36
+ID605858,William Cox,2007-07-01,18,"117 Jonathan Point, Rabat, Malta",Malta,No,93.6
+ID734791,Nicole Riddle,2007-06-20,18,"175 Mary Crest, Rabat, Malta",Malta,Yes,104.61
+ID962631,Jennifer Acosta,2007-05-10,18,"31 Michael Village, Birkirkara, Malta",Malta,No,127.09
+ID191432,Nicole Walker,2007-04-24,18,"USCGC Chase, FPO AE 11819",Global,Yes,67.67
+ID493317,Charles Kelly,2007-04-15,18,"94 Brian Meadows, Birkirkara, Malta",Malta,No,21.83
+ID846883,Gregg Scott,2007-03-28,18,"36 John Spring, St. Julian's, Malta",Malta,No,100.24
+ID981138,Philip Jackson,2007-02-23,18,"180 Kendra Stream, St. Julian's, Malta",Malta,No,95.19
+ID121925,Lisa Perez,2007-02-06,18,"26 Anna Avenue, Mdina, Malta",Malta,No,98.52
+ID379576,Jane Ellis,2007-01-16,18,"139 Jacob Causeway, Birkirkara, Malta",Malta,No,97.07
+ID864774,Randall Rodriguez,2007-01-11,18,"187 Kyle Ways, Valletta, Malta",Malta,No,98.77
+ID394736,Clayton Holland,2007-01-10,18,"127 Gonzalez Coves, Mdina, Malta",Malta,No,121.8
+ID554973,Katelyn Hinton,2006-11-04,19,"150 Kurt Key, Birkirkara, Malta",Malta,Yes,56.75
+ID652204,Olivia Hernandez,2006-09-12,19,"168 Garcia Roads, St. Julian's, Malta",Malta,Yes,34.33
+ID559974,Gregory Alexander,2006-08-21,19,"17 Karen Springs, Rabat, Malta",Malta,No,76.32
+ID920171,Daniel Chapman,2006-08-10,19,"75 Kristina Garden, St. Julian's, Malta",Malta,No,20.0
+ID912215,Benjamin Miller,2006-08-10,19,"105 Shannon Common, Mosta, Malta",Malta,No,60.72
+ID131994,Denise Brandt,2006-06-10,19,"22 Flores Overpass, St. Julian's, Malta",Malta,No,92.01
+ID283358,Samantha Williams,2006-04-15,19,"52 Amanda Corners, Valletta, Malta",Malta,No,36.49
+ID858556,Travis Gomez,2006-02-24,19,"45 Patricia Stream, Mosta, Malta",Malta,No,54.91
+ID758997,Jessica Davis,2006-02-12,19,"57085 Brown Ferry Suite 468, East Matthewview, GA 87996",Global,No,86.48
+ID926507,Francis Taylor,2006-02-09,19,"61 Perry Estate, Valletta, Malta",Malta,Yes,113.43
+ID274741,Jacqueline Higgins,2006-01-23,19,"43 Warren Mount, Birkirkara, Malta",Malta,No,75.36
+ID844734,Mr. Eric Cox III,2005-12-29,20,"36 Fleming Pines, St. Julian's, Malta",Malta,No,75.89
+ID145009,Dennis Taylor,2005-12-18,20,"99 Mcdaniel River, Valletta, Malta",Malta,No,55.73
+ID299170,Michael King,2005-11-01,20,"64 Amanda Hill, Mdina, Malta",Malta,Yes,99.57
+ID545934,Lindsay Curry,2005-09-04,20,"0995 Brandon Islands Suite 709, North Patricia, DC 18020",Global,No,96.48
+ID400006,Alex Frederick,2005-08-01,20,"40 Brown Roads, Birkirkara, Malta",Malta,No,20.0
+ID891628,Tammy Lester,2005-07-23,20,"131 Andre Corners, Mosta, Malta",Malta,No,114.95
+ID170966,Alexander Stephens,2005-07-21,20,"152 Cooper Passage, Rabat, Malta",Malta,No,20.0
+ID959883,Deborah Harding,2005-06-14,20,"171 Christy Spring, St. Julian's, Malta",Malta,No,122.15
+ID753846,Justin Evans,2005-06-04,20,"3695 White Place, Williamside, SD 26218",Global,Yes,98.14
+ID348747,George Campbell,2005-05-30,20,"76 Barker Causeway, Valletta, Malta",Malta,No,70.03
+ID778809,Pamela Castro,2005-05-26,20,"8 Gonzalez Center, Valletta, Malta",Malta,Yes,87.85
+ID180071,Paula Christensen,2005-03-25,20,"153 Cox Hill, St. Julian's, Malta",Malta,No,68.32
+ID913687,Tamara Cook,2005-02-20,20,"114 Brewer Roads, Rabat, Malta",Malta,No,27.06
+ID511063,Stephanie Hernandez,2005-01-12,20,"117 Olsen Parks, Rabat, Malta",Malta,No,137.47
+ID616278,Robert Nelson,2005-01-04,20,"91 David Motorway, Birkirkara, Malta",Malta,No,139.4
+ID591063,Olivia Kirby,2004-12-27,21,"13 Donna Cove, Sliema, Malta",Malta,No,91.68
+ID283078,Sarah Brown,2004-12-18,21,"12 Norma Roads, Mdina, Malta",Malta,No,70.38
+ID420543,Justin Sanchez,2004-10-25,21,"148 Myers Vista, Rabat, Malta",Malta,No,38.1
+ID551400,Shannon Bentley,2004-10-16,21,"182 James Walk, Valletta, Malta",Malta,Yes,109.01
+ID139689,Nicole White,2004-09-22,21,"155 Garza Turnpike, Sliema, Malta",Malta,Yes,128.69
+ID420736,Kathy Hansen,2004-09-01,21,"44 Amanda Expressway, Mdina, Malta",Malta,No,133.15
+ID296196,Jeffrey Smith,2004-07-26,21,"7586 Horton Spurs, Kathrynmouth, MO 58158",Global,No,91.43
+ID213181,Timothy Williams,2004-07-21,21,"67 Jeffrey Isle, Birkirkara, Malta",Malta,No,93.43
+ID143999,Anthony Rodriguez,2004-07-16,21,"11 Maria Knolls, Mdina, Malta",Malta,No,59.51
+ID596515,Casey Johnson,2004-07-15,21,"45 David Forest, Mdina, Malta",Malta,No,65.91
+ID556309,Cindy Lucas,2004-06-07,21,"60 Nielsen Island, Valletta, Malta",Malta,No,143.19
+ID333404,Yolanda Smith,2004-05-04,21,"138 Christina Divide, Birkirkara, Malta",Malta,No,69.73
+ID862709,Margaret Sanders,2004-04-09,21,"USS Newman, FPO AE 85023",Global,Yes,83.07
+ID931701,Christy Watson,2004-02-22,21,"6589 Holloway Loop Suite 304, West Martinside, UT 31089",Global,No,33.66
+ID453991,Carly Holmes,2004-02-04,21,"157 Mccarthy Turnpike, Mosta, Malta",Malta,No,83.72
+ID303206,Jeffery Horton,2004-02-03,21,"159 James Station, Mdina, Malta",Malta,No,74.71
+ID229974,Robert Tucker,2003-12-09,22,"767 Miranda Park Apt. 501, West Cheryl, NV 38451",Global,Yes,84.45
+ID668237,Walter Robinson,2003-10-24,22,"47 Sheila Viaduct, Mosta, Malta",Malta,No,114.77
+ID382425,Heather Mason,2003-10-23,22,"111 Katherine Pine, St. Julian's, Malta",Malta,No,47.08
+ID177642,Elizabeth Lynch,2003-10-10,22,"175 Gonzalez Burgs, Mdina, Malta",Malta,No,71.41
+ID600544,Jane Anthony,2003-10-03,22,"35 David Course, Mosta, Malta",Malta,No,99.3
+ID862376,Scott Buck,2003-09-18,22,"33 Diana Court, St. Julian's, Malta",Malta,No,36.98
+ID408786,James Thomas,2003-09-06,22,"16 Nathan Circle, Valletta, Malta",Malta,Yes,87.05
+ID368055,David Cain,2003-06-16,22,"13 Chapman Point, Birkirkara, Malta",Malta,No,81.56
+ID497056,Michelle Poole,2003-03-29,22,"4 Conley Squares, Valletta, Malta",Malta,Yes,47.52
+ID851002,Stephanie Vaughn,2003-03-27,22,"172 Steven Coves, Rabat, Malta",Malta,No,68.84
+ID761768,James Campos,2003-03-04,22,"160 Toni Ports, Sliema, Malta",Malta,No,108.52
+ID361938,Angela Jones,2003-02-07,22,"30 Chang Isle, Mdina, Malta",Malta,No,42.55
+ID284170,Marisa Sutton,2002-12-08,23,"42 Greene Shoal, Sliema, Malta",Malta,No,80.98
+ID901470,Nicholas Archer,2002-10-26,23,"57 Susan Prairie, Mdina, Malta",Malta,No,108.72
+ID200757,Brandi Miller,2002-10-13,23,"100 Vargas Plain, Valletta, Malta",Malta,No,79.13
+ID578058,Anthony Werner,2002-08-29,23,"34 Justin Crossing, Mdina, Malta",Malta,No,116.19
+ID633155,John Wolfe,2002-08-24,23,"85 Christina Plains, Mdina, Malta",Malta,Yes,97.14
+ID603121,Collin Smith,2002-08-22,23,"52 Brown Curve, Rabat, Malta",Malta,Yes,59.21
+ID736298,Chad Ellis,2002-08-06,23,"511 Angela Summit Suite 233, North Adam, PA 36262",Global,No,29.52
+ID723882,Elizabeth Willis,2002-07-31,23,"166 Ryan River, Sliema, Malta",Malta,No,105.45
+ID282197,Mark Ramos,2002-04-14,23,"101 Peter Club, Rabat, Malta",Malta,No,63.17
+ID775640,Ms. Crystal Ramsey MD,2002-04-13,23,"134 Lam Isle, Rabat, Malta",Malta,No,66.07
+ID317567,Mr. Gregory Huang,2002-02-17,23,"7 Gabrielle Key, Rabat, Malta",Malta,No,58.83
+ID325274,Terrance Armstrong,2002-02-02,23,"150 Megan Run, Rabat, Malta",Malta,No,48.22
+ID643623,Betty Meadows,2002-01-30,23,"050 Mike Rest Suite 237, Evansborough, PA 48461",Global,No,90.53
+ID497192,Christopher Dawson,2001-12-15,24,"747 Dyer Court, North Daniel, UT 57726",Global,Yes,75.85
+ID941307,Michelle Pierce,2001-10-03,24,"6 Velez Unions, Mosta, Malta",Malta,No,100.52
+ID581999,Christopher Kennedy,2001-09-22,24,"00624 Wade Creek, Colemouth, OK 50233",Global,No,59.05
+ID976715,Kevin Ramos,2001-08-06,24,"158 Gonzalez Common, Valletta, Malta",Malta,No,63.32
+ID141358,Rodney Coleman,2001-07-20,24,"30 Obrien Fords, St. Julian's, Malta",Malta,Yes,69.92
+ID992306,Brianna Lyons,2001-06-18,24,"7717 Benjamin Drives, Chrischester, AR 99743",Global,No,56.07
+ID418541,Jamie Mckay,2001-04-27,24,"138 Rodriguez Landing, Mosta, Malta",Malta,No,103.71
+ID874496,Brianna Roman,2001-04-23,24,"100 Rush Orchard, Rabat, Malta",Malta,No,141.86
+ID460588,Emily Maldonado,2001-04-20,24,"117 Chambers Meadows, Mdina, Malta",Malta,No,153.64
+ID993658,Danielle Johnson,2001-04-06,24,"135 Jones Rest, Valletta, Malta",Malta,No,93.34
+ID742167,Robert Simpson,2001-03-30,24,"77 Hawkins Meadow, Rabat, Malta",Malta,Yes,88.78
+ID670728,Rachel Cuevas,2001-02-17,24,"517 Rebecca Freeway, Port Jamesmouth, AK 98711",Global,No,85.88
+ID323257,Lauren Warren,2001-02-08,24,"195 Patricia Circles, Sliema, Malta",Malta,Yes,108.61
+ID677122,Timothy Fischer,2000-12-05,25,"118 Morrow Extensions, Sliema, Malta",Malta,No,81.69
+ID181113,Kaylee Moore,2000-10-31,25,"173 Mike Plain, Rabat, Malta",Malta,No,71.67
+ID331415,Joanna Parker,2000-09-26,25,"102 Ronald Place, St. Julian's, Malta",Malta,No,76.2
+ID222458,Brian Hawkins,2000-09-23,25,"154 Allison Ferry, St. Julian's, Malta",Malta,No,69.81
+ID220108,Darryl Phillips,2000-09-10,25,"36 Ashley Cliff, Valletta, Malta",Malta,No,82.48
+ID898584,Mr. Ricky Rangel MD,2000-08-16,25,"15206 Miranda Shoals Suite 135, Grossbury, NC 77614",Global,No,67.34
+ID897240,Paula Carey,2000-07-24,25,"6986 Shaw Crossing Apt. 966, Port Kathleenside, RI 63970",Global,No,103.03
+ID261164,Tonya Miller,2000-06-07,25,"179 Thomas Crescent, Mosta, Malta",Malta,Yes,82.9
+ID376619,Anna Hill,2000-06-01,25,"57 Tony Parkway, Sliema, Malta",Malta,Yes,95.6
+ID991623,Lori Martinez,2000-05-04,25,"15 Williams Ramp, St. Julian's, Malta",Malta,No,89.92
+ID791591,Molly Boyd,2000-03-25,25,"35 Thomas Plain, Sliema, Malta",Malta,No,58.45
+ID575280,Danielle Miller,2000-03-15,25,"5 Shane Cliff, Valletta, Malta",Malta,No,149.54
+ID551588,Jason Rodriguez,2000-03-07,25,"67 Craig Expressway, Mosta, Malta",Malta,No,65.11
+ID126605,Daniel Jackson,2000-01-10,25,"Unit 3572 Box 9779, DPO AP 23222",Global,No,89.56
+ID762819,George Oliver,2000-01-09,25,"188 Angela Place, Birkirkara, Malta",Malta,No,118.31
+ID564852,Cassidy Roberts,2000-01-04,25,"106 Alexandria Highway, Birkirkara, Malta",Malta,No,62.61
+ID797549,Andrea Morris,1999-12-07,26,"55 Andrea Fall, Mdina, Malta",Malta,Yes,84.03
+ID364189,Jeffery Martin,1999-11-28,26,"55 Chavez Mills, Rabat, Malta",Malta,No,57.36
+ID637086,Donna Clarke,1999-11-21,26,"80 William Landing, Mosta, Malta",Malta,No,73.7
+ID716111,William Schmidt,1999-11-17,26,"4 Scott Tunnel, Valletta, Malta",Malta,No,84.66
+ID224357,Martha Townsend,1999-11-17,26,"170 Gomez Flats, Sliema, Malta",Malta,Yes,120.97
+ID196329,Darlene White,1999-11-15,26,"034 Lee Overpass Apt. 769, Reeseview, NM 31617",Global,No,92.44
+ID513713,Christopher Hernandez,1999-11-02,26,"PSC 3203, Box 0720, APO AE 20295",Global,No,62.73
+ID950152,Evan Fowler,1999-09-25,26,"12 Wheeler Loaf, Rabat, Malta",Malta,No,70.7
+ID503731,Lori Winters,1999-09-11,26,"147 Jackson Square, Birkirkara, Malta",Malta,No,99.8
+ID287285,Amber Krueger,1999-08-19,26,"147 Michael Inlet, St. Julian's, Malta",Malta,No,52.19
+ID189491,Anna Goodwin,1999-07-06,26,"52 French Heights, Valletta, Malta",Malta,Yes,34.04
+ID687631,Danielle Harding,1999-06-30,26,"141 Garcia Pine, Rabat, Malta",Malta,No,101.3
+ID447774,Joseph Schroeder,1999-06-21,26,"160 Shannon Ridge, Mdina, Malta",Malta,Yes,27.61
+ID274792,Jared Franklin,1999-06-03,26,"11 Alex Lake, Valletta, Malta",Malta,No,103.55
+ID474526,Timothy Stewart,1999-05-21,26,"110 Sullivan Extensions, Rabat, Malta",Malta,No,101.47
+ID624509,Ryan Ryan,1999-05-14,26,"96 Stacy Tunnel, Birkirkara, Malta",Malta,No,85.82
+ID497916,Eric Phillips,1999-04-23,26,"54 Stephanie Ville, Valletta, Malta",Malta,No,121.94
+ID484206,Jodi Miller,1999-04-19,26,"115 Valerie Rapid, Mdina, Malta",Malta,No,122.38
+ID807338,Colleen Cox,1999-04-05,26,"160 Price Square, Mosta, Malta",Malta,No,59.37
+ID207436,Ana Heath,1999-03-01,26,"114 Daniel Place, Valletta, Malta",Malta,No,60.02
+ID147966,Audrey Coleman,1999-02-25,26,"57 Gutierrez Trafficway, Rabat, Malta",Malta,Yes,101.98
+ID169302,Alexander Perez,1999-02-21,26,"101 Carol Ridge, Valletta, Malta",Malta,Yes,86.93
+ID395569,David Nelson,1999-02-01,26,"189 Roberson Forges, Mosta, Malta",Malta,No,36.09
+ID358766,Hannah Gibson,1999-01-22,26,"194 Debra Hills, Sliema, Malta",Malta,No,94.79
+ID917414,Sandra Nelson MD,1998-12-27,27,"72 Michael Drive, Sliema, Malta",Malta,No,107.18
+ID388097,Austin Rogers,1998-09-23,27,"9 Poole Park, Rabat, Malta",Malta,No,56.7
+ID904932,Victoria Rhodes,1998-09-20,27,"801 Carolyn Ridge, Westmouth, ME 24342",Global,No,94.21
+ID116421,Jimmy Jones MD,1998-08-30,27,"186 Moore Gateway, St. Julian's, Malta",Malta,No,77.59
+ID955724,Brittany Hogan,1998-05-29,27,"182 Carter Cliffs, Birkirkara, Malta",Malta,No,124.41
+ID161182,Rebecca Yoder,1998-05-01,27,"10 Cunningham Rapids, Sliema, Malta",Malta,Yes,74.28
+ID146846,Kenneth Hensley,1998-04-29,27,"128 Nicole Isle, Mdina, Malta",Malta,No,89.41
+ID864779,Patrick Gonzalez,1998-04-17,27,"105 Jonathan View, Mdina, Malta",Malta,No,57.14
+ID186081,Kimberly Massey,1998-04-17,27,"109 Salazar Via, Mosta, Malta",Malta,No,97.85
+ID740150,Mr. Henry Joyce,1998-04-10,27,"106 Lauren Squares, Valletta, Malta",Malta,Yes,83.18
+ID894790,Joshua Woodward,1998-04-04,27,"45 Melissa Court, Mdina, Malta",Malta,No,80.19
+ID106097,Hannah Robinson,1998-02-23,27,"406 Nichols Isle Apt. 063, Ruthmouth, AK 74709",Global,No,97.11
+ID678720,Rhonda George,1998-02-18,27,"USCGC Tanner, FPO AA 08109",Global,No,111.57
+ID516074,Levi Holden,1998-02-05,27,"39045 Gina Plains, North Jennifer, MN 20838",Global,No,116.58
+ID421551,Kimberly Hodges,1998-01-24,27,"121 Christopher Parkways, Rabat, Malta",Malta,No,53.3
+ID621925,Suzanne Robbins,1997-11-05,28,"710 Fischer Well Suite 703, East Olivia, DE 70352",Global,Yes,93.87
+ID199522,Robert Erickson,1997-11-03,28,"107 Rodney Spring, Rabat, Malta",Malta,No,65.17
+ID463604,Samuel Joseph,1997-11-02,28,"869 Roberts Meadow, West James, MN 89829",Global,Yes,89.82
+ID397780,Trevor Ho,1997-09-30,28,"54 Denise Isle, Sliema, Malta",Malta,No,115.11
+ID854697,Michael Cox,1997-09-21,28,"197 Bennett Flat, Mosta, Malta",Malta,No,52.99
+ID537390,Sarah Hill,1997-08-19,28,"76 Mayer Mountain, Birkirkara, Malta",Malta,No,102.37
+ID351104,Cynthia Johnson,1997-08-14,28,"191 Jared Glens, Rabat, Malta",Malta,No,106.4
+ID701985,Alexa Phillips,1997-08-06,28,"197 Bradshaw Stream, Birkirkara, Malta",Malta,No,92.07
+ID870411,Katie Olsen,1997-07-10,28,"114 Brian Court, St. Julian's, Malta",Malta,No,132.69
+ID250563,Matthew Lloyd,1997-07-05,28,"144 Ann River, Mdina, Malta",Malta,No,100.42
+ID502842,Regina Franklin,1997-06-19,28,"146 Kevin Corner, Birkirkara, Malta",Malta,Yes,64.53
+ID112507,David Castro,1997-06-08,28,"166 Matthews Lodge, Mdina, Malta",Malta,Yes,44.76
+ID928875,Christopher Sims,1997-05-04,28,"141 Debbie Spur, Valletta, Malta",Malta,No,77.41
+ID473010,Jennifer Gonzalez,1997-03-12,28,"88 Jenny Extensions, St. Julian's, Malta",Malta,No,87.34
+ID266677,Jose Henry,1997-01-16,28,"172 Spencer Shoal, Birkirkara, Malta",Malta,No,88.57
+ID353941,Dr. James Coleman,1996-12-19,29,"43 Banks Land, Sliema, Malta",Malta,No,78.94
+ID621266,Joanne Gibson,1996-12-11,29,"120 Brenda Lodge, Rabat, Malta",Malta,No,131.05
+ID258343,Jordan Bryant,1996-11-08,29,"732 Kevin Common, Ryanside, VT 80652",Global,No,49.77
+ID363494,Mary Jones,1996-09-11,29,"66 Kevin Points, Valletta, Malta",Malta,No,43.85
+ID406018,Joseph Brown,1996-09-08,29,"291 Joanna Crossing Apt. 978, Port Andrew, NJ 74810",Global,Yes,74.2
+ID927523,Michelle Thomas,1996-05-25,29,"95 Laura Brooks, Sliema, Malta",Malta,No,91.11
+ID717985,Sergio Graham,1996-05-14,29,"94 Rodney Square, Valletta, Malta",Malta,No,50.76
+ID276511,Jacob Lewis,1996-05-14,29,"92 Clarke Loaf, Sliema, Malta",Malta,No,79.58
+ID198287,Kimberly Collins,1996-04-18,29,"44 Webb Loaf, Birkirkara, Malta",Malta,Yes,20.28
+ID389520,Brian Boyd,1996-04-10,29,"85 Jessica Groves, Birkirkara, Malta",Malta,No,126.03
+ID943088,Veronica Reed,1996-03-04,29,"585 Scott Pine, Pricechester, WA 98821",Global,No,54.25
+ID534558,Anthony Tanner,1996-02-29,29,"144 Jill Shoals, Mosta, Malta",Malta,No,85.29
+ID540379,Stephen Johnson,1996-01-28,29,"82 Adams Mission, Mdina, Malta",Malta,No,38.89
+ID269155,Joshua Kim,1995-12-24,30,"47 Anita Curve, Mosta, Malta",Malta,No,113.62
+ID623569,Tyler Peterson,1995-12-12,30,"150 Renee Station, Sliema, Malta",Malta,Yes,20.0
+ID638827,Tracy Kelly,1995-12-08,30,"124 Lopez Field, Sliema, Malta",Malta,No,53.31
+ID922044,Regina Smith,1995-11-24,30,"17 Claudia Stream, Mdina, Malta",Malta,Yes,88.22
+ID758580,Rose Watson,1995-11-08,30,"142 Nichols Creek, Sliema, Malta",Malta,No,58.56
+ID484380,Melissa Jones,1995-10-23,30,"2654 Williams Mountains, New Dwayne, OR 89890",Global,No,55.0
+ID814150,Judy Gray DDS,1995-10-14,30,"Unit 8950 Box 8941, DPO AA 05634",Global,No,59.17
+ID411992,Mary Bradley,1995-08-29,30,"198 Manning Underpass, St. Julian's, Malta",Malta,No,65.34
+ID797774,Karl Smith,1995-08-20,30,"120 Waller Springs, St. Julian's, Malta",Malta,No,20.0
+ID362367,Tonya Richards,1995-08-14,30,"96 Keith Center, Rabat, Malta",Malta,No,88.34
+ID835827,Margaret Davis,1995-07-29,30,"165 Katrina Drives, St. Julian's, Malta",Malta,No,64.76
+ID105004,David Combs,1995-07-22,30,"174 Samantha Lane, Birkirkara, Malta",Malta,Yes,70.4
+ID395501,Francisco Ruiz,1995-07-13,30,"91 Vasquez Summit, Birkirkara, Malta",Malta,Yes,108.17
+ID233542,Lisa Cooper,1995-06-23,30,"106 Tina Run, Mosta, Malta",Malta,No,119.38
+ID674987,Abigail Brooks,1995-04-14,30,"17 Galloway Circles, Valletta, Malta",Malta,No,71.59
+ID476777,Justin Keith,1995-04-07,30,"3790 Graham Road, Reevesstad, NJ 27167",Global,No,53.99
+ID900286,Christopher Cardenas,1995-04-01,30,"86 Rodney Court, Mdina, Malta",Malta,No,63.63
+ID398815,Marvin Moses,1995-03-08,30,"Unit 9460 Box 4984, DPO AA 46954",Global,No,77.54
+ID962392,Charles Meyer,1995-03-06,30,"33 Benitez Junctions, Mosta, Malta",Malta,No,64.27
+ID687894,Jonathan Reynolds,1995-02-22,30,"45 Michele Mount, Birkirkara, Malta",Malta,No,82.14
+ID824453,Robert Berry,1994-12-21,31,"87 Shawna Bypass, Valletta, Malta",Malta,Yes,129.99
+ID895203,John Tran,1994-11-09,31,"200 Stephanie Row, St. Julian's, Malta",Malta,No,64.92
+ID700236,John Montgomery,1994-10-15,31,"81910 Alvin Freeway, New Latoyastad, AK 26937",Global,No,66.76
+ID792316,Thomas Douglas,1994-09-18,31,"82 Valdez Glen, Birkirkara, Malta",Malta,No,127.54
+ID937391,Stephanie Brown,1994-09-05,31,"82 Frederick Square, St. Julian's, Malta",Malta,Yes,53.54
+ID465182,Paula Graham,1994-03-11,31,"7782 Harris Green Suite 578, North Patrickland, OH 29109",Global,No,95.33
+ID401641,Craig Jones,1994-02-28,31,"174 Michael Route, St. Julian's, Malta",Malta,No,57.78
+ID402555,Mary Ramirez,1994-01-28,31,"130 Moore Estate, St. Julian's, Malta",Malta,No,103.75
+ID704325,Carl Flores,1994-01-23,31,"235 Lauren Square Apt. 141, East Meghanstad, NC 49203",Global,No,70.1
+ID173939,Jessica Harmon,1994-01-20,31,"20 Davis Burg, Mosta, Malta",Malta,No,62.21
+ID588875,Christina Ayala,1993-11-10,32,"93 Thomas Pines, Birkirkara, Malta",Malta,Yes,69.05
+ID455611,George Clark,1993-09-12,32,"27 Maxwell Walk, Mosta, Malta",Malta,No,64.95
+ID216643,Travis Rice,1993-08-31,32,"540 Le Green Apt. 182, Turnerton, FL 01108",Global,Yes,105.13
+ID331350,Samantha George,1993-07-20,32,"200 Juan Burgs, Valletta, Malta",Malta,No,131.28
+ID174209,Frank Combs,1993-06-04,32,"169 Keith Islands, Valletta, Malta",Malta,No,93.15
+ID367130,Clinton Dodson,1993-05-25,32,"183 Lewis Crescent, Rabat, Malta",Malta,No,69.49
+ID372914,Lori Cole,1993-05-24,32,"29 Maynard Walk, Rabat, Malta",Malta,No,117.78
+ID606061,Jason Harrison,1993-05-18,32,"150 Gutierrez Grove, Mosta, Malta",Malta,No,38.9
+ID964028,Michael Adams,1993-05-16,32,"75 King Street, Valletta, Malta",Malta,No,69.18
+ID380898,Courtney Chapman,1993-05-13,32,"173 Lori Orchard, Rabat, Malta",Malta,No,45.23
+ID674791,Samantha Turner,1993-02-14,32,"255 Michael Passage Apt. 003, Lake Andrew, CA 81877",Global,Yes,82.08
+ID112244,Christopher Hammond,1993-02-14,32,"13354 Raymond Vista, East Abigailtown, MA 37192",Global,Yes,95.1
+ID203224,Kyle Hunter,1993-01-08,32,"102 Curry Drives, St. Julian's, Malta",Malta,No,87.68
+ID218746,Michael Williams,1992-12-08,33,"43 Bennett Place, St. Julian's, Malta",Malta,No,116.69
+ID433977,James Thomas,1992-12-07,33,"142 Kenneth Court, Rabat, Malta",Malta,No,142.17
+ID600788,Ashley Molina,1992-12-05,33,"133 Coleman Shoal, Valletta, Malta",Malta,No,74.5
+ID442073,Katherine Martinez,1992-11-13,33,"114 Jackson Rapid, Mdina, Malta",Malta,No,76.64
+ID344359,Brian Wade Jr.,1992-11-09,33,"131 Washington Avenue, Rabat, Malta",Malta,No,139.66
+ID353382,Shannon Cohen,1992-10-27,33,"43 Lisa Glen, Sliema, Malta",Malta,No,59.99
+ID568460,Ann Jacobs,1992-10-14,33,"754 Herman Heights Suite 500, Port Juan, AL 74893",Global,Yes,40.39
+ID765984,Phillip Hendrix,1992-09-21,33,"15 Tiffany Island, Mosta, Malta",Malta,No,37.57
+ID459165,Oscar Sanchez,1992-09-02,33,"85 Chang Run, Birkirkara, Malta",Malta,No,67.86
+ID194571,Kurt Porter,1992-06-20,33,"63 Robert Stream, Rabat, Malta",Malta,No,92.74
+ID870554,Sheryl Simmons,1992-06-08,33,"88 Jacob Club, Valletta, Malta",Malta,Yes,70.15
+ID526631,Amanda Rodriguez,1992-06-08,33,"83 Fernandez Via, Birkirkara, Malta",Malta,No,153.01
+ID250588,James Harris,1992-05-20,33,"149 Whitney Drives, Rabat, Malta",Malta,No,107.45
+ID262163,Haley Cortez,1992-03-17,33,"6154 Allen Inlet Suite 227, Coxborough, MA 41960",Global,No,74.66
+ID714794,Gavin Miller,1992-03-02,33,"4 Weaver Village, Mosta, Malta",Malta,No,89.41
+ID528611,Ralph Best,1991-12-12,34,"5131 Lamb Alley, Ronaldland, VT 38690",Global,No,108.6
+ID878361,Bethany Taylor,1991-11-22,34,"124 Eileen Views, Mosta, Malta",Malta,Yes,86.93
+ID348211,Misty Acosta,1991-11-03,34,"107 Miguel Creek, St. Julian's, Malta",Malta,No,61.21
+ID445615,Rebecca Smith,1991-10-22,34,"122 Russell Knoll, Birkirkara, Malta",Malta,Yes,48.7
+ID301893,Thomas Weiss,1991-10-05,34,"63 Lopez Shoal, Rabat, Malta",Malta,No,111.99
+ID942557,Shannon Jones,1991-07-12,34,"59 Murphy Course, Birkirkara, Malta",Malta,No,79.58
+ID226391,Mrs. Tiffany Stephens,1991-05-26,34,"119 Christina Stream, Mdina, Malta",Malta,No,117.0
+ID543623,Jonathan Castaneda,1991-05-15,34,"161 Adam Point, Rabat, Malta",Malta,No,40.56
+ID590369,Christopher Lewis,1991-05-06,34,"40 Porter Stravenue, Rabat, Malta",Malta,No,130.43
+ID368379,Jeremy Owens,1991-05-01,34,"17892 Wood Field, Mooreborough, WY 69371",Global,No,89.87
+ID116056,Carlos Morales,1991-04-14,34,"97 Madison Lights, Rabat, Malta",Malta,No,110.5
+ID945496,Tracy Walker,1991-03-20,34,"49508 Moon Falls, Castanedamouth, IN 10341",Global,Yes,71.86
+ID705529,Michele Walker,1991-03-12,34,"7 Perez Park, Sliema, Malta",Malta,Yes,50.63
+ID959509,Matthew Johnson,1991-03-03,34,"50 Johnson Coves, Mosta, Malta",Malta,No,143.45
+ID470877,Diana Meadows,1991-01-28,34,"Unit 0433 Box 8566, DPO AE 78629",Global,No,110.65
+ID754861,Rachel Wilson,1991-01-10,34,"74 Shelley Grove, St. Julian's, Malta",Malta,No,22.79
+ID138478,Thomas Mccarthy,1990-12-19,35,"157 Grimes Walks, Mdina, Malta",Malta,No,89.88
+ID205043,Alexander Cox,1990-12-06,35,"30 Hunt Wells, Mdina, Malta",Malta,No,63.57
+ID955068,Laura Bradley,1990-11-18,35,"172 Curtis Villages, St. Julian's, Malta",Malta,No,113.42
+ID452447,Ms. Taylor Smith,1990-11-04,35,"31 Mario Brooks, Valletta, Malta",Malta,No,80.57
+ID989971,Emily Gonzalez,1990-10-12,35,"72 Wyatt Fall, St. Julian's, Malta",Malta,Yes,89.82
+ID460025,Kelly Daniel,1990-08-22,35,"1 John Falls, Mdina, Malta",Malta,No,82.03
+ID631985,Jordan Gonzalez,1990-08-11,35,"167 Sanchez Crest, Sliema, Malta",Malta,No,70.12
+ID533999,Alisha Zuniga,1990-08-04,35,"56 Nicholas Path, Valletta, Malta",Malta,No,100.59
+ID551764,Reginald Mckay,1990-07-17,35,"187 Stark Parks, Mdina, Malta",Malta,Yes,51.42
+ID531028,David Jones,1990-07-14,35,"74 James Mission, Sliema, Malta",Malta,No,85.94
+ID637630,Wendy Edwards,1990-07-10,35,"88 Robert Estate, Mosta, Malta",Malta,No,59.76
+ID707418,Ryan Taylor,1990-05-18,35,"117 Jordan Land, Sliema, Malta",Malta,No,49.61
+ID766412,Isaiah Jennings,1990-05-13,35,"168 Darryl Mountains, Mosta, Malta",Malta,No,51.44
+ID202472,Elizabeth Rios,1990-04-13,35,"4 Kidd Glens, Rabat, Malta",Malta,No,75.43
+ID875412,Elizabeth Moreno,1990-03-13,35,"11 Richard Prairie, St. Julian's, Malta",Malta,Yes,93.45
+ID580308,Kimberly Jones,1990-03-06,35,"163 Erica Street, St. Julian's, Malta",Malta,No,75.36
+ID523126,Stephanie Griffin,1990-02-20,35,"160 Allison Throughway, Birkirkara, Malta",Malta,Yes,77.53
+ID956086,Sonya Johnson,1990-01-27,35,"45 Heidi Alley, Rabat, Malta",Malta,No,64.86
+ID913385,Jessica Thornton,1990-01-08,35,"7 Cook Avenue, Mdina, Malta",Malta,No,54.78
+ID442329,Nicholas Fritz,1990-01-04,35,"105 Ramos Camp, Sliema, Malta",Malta,No,148.27
+ID666589,Mrs. Jennifer Hernandez,1990-01-03,35,"49 Torres Rest, Birkirkara, Malta",Malta,No,78.86
+ID790909,David Miles,1989-11-26,36,"285 Wesley Lakes, West Melissaburgh, OR 35255",Global,No,40.67
+ID643412,Jeffrey Wolfe,1989-11-06,36,"197 William Vista, Valletta, Malta",Malta,No,66.2
+ID783315,Ryan Ingram,1989-10-05,36,"118 Michael Branch, Valletta, Malta",Malta,No,41.87
+ID390200,Richard Frederick,1989-09-11,36,"67 Ryan Extensions, Sliema, Malta",Malta,Yes,102.69
+ID241740,Jasmine Dillon,1989-09-06,36,"178 Michael Forks, Mosta, Malta",Malta,Yes,44.51
+ID133043,Brenda May,1989-07-25,36,"85 Hill Squares, Mosta, Malta",Malta,No,98.42
+ID400022,William Madden,1989-07-09,36,"47 Camacho Stream, Mosta, Malta",Malta,No,73.11
+ID415007,Brenda Hernandez,1989-06-07,36,"40523 Peterson Route Apt. 270, South Russellhaven, IL 83630",Global,No,49.24
+ID868865,Kenneth Ball,1989-05-23,36,"9 Burton Corner, Sliema, Malta",Malta,No,41.4
+ID673889,Jacob Calhoun,1989-04-22,36,"41 Jacobs Courts, Sliema, Malta",Malta,No,109.91
+ID214787,Jeremy Olson,1989-04-15,36,"49 Wade Shore, Valletta, Malta",Malta,No,99.57
+ID876415,Tammy Palmer,1989-03-28,36,"67044 Christopher Ports, Port Stephanie, MI 29599",Global,No,74.06
+ID302484,Stephanie Jackson,1989-03-22,36,"28 Benton Springs, St. Julian's, Malta",Malta,Yes,95.53
+ID769179,Angela Andrade,1989-03-04,36,"140 Anderson Tunnel, Sliema, Malta",Malta,No,143.27
+ID647830,Donald Rush,1989-02-05,36,"16 Samantha Land, Mosta, Malta",Malta,No,126.29
+ID381614,Lucas Brown,1989-02-01,36,"73 Morrison Run, Mdina, Malta",Malta,No,97.06
+ID689692,Sean York,1989-01-16,36,"169 Jeffery Pass, Rabat, Malta",Malta,Yes,77.58
+ID170300,Justin Weber,1988-12-24,37,"38 Kathryn Mills, Rabat, Malta",Malta,No,89.48
+ID681940,Amber Berry DDS,1988-12-22,37,"61 Harrison Knolls, Birkirkara, Malta",Malta,No,88.44
+ID895281,Cody Serrano,1988-12-17,37,"22 James Manors, St. Julian's, Malta",Malta,No,79.04
+ID929711,Erin Aguilar,1988-12-14,37,"181 Steven Fork, Rabat, Malta",Malta,No,48.35
+ID378736,Ricky Smith,1988-12-09,37,"130 Jeffrey Station, Valletta, Malta",Malta,No,48.13
+ID622760,Cristian Bennett,1988-11-27,37,"6689 Donald Grove, Lake Brendaton, MN 47797",Global,Yes,37.46
+ID147446,Jason Solis,1988-11-25,37,"192 Fox Harbors, Rabat, Malta",Malta,No,62.52
+ID204635,Clinton Thomas,1988-10-12,37,"141 Baker Tunnel, St. Julian's, Malta",Malta,Yes,86.85
+ID356178,Amy Reyes,1988-10-08,37,"10 Bass Lodge, St. Julian's, Malta",Malta,No,74.05
+ID118331,Alex Moore,1988-06-22,37,"189 Underwood Mews, St. Julian's, Malta",Malta,No,126.18
+ID263044,Amanda Hunter,1988-03-27,37,"45 Jessica Squares, Birkirkara, Malta",Malta,No,73.22
+ID662152,Jennifer Estes,1988-02-08,37,"22 Gomez Road, Birkirkara, Malta",Malta,No,130.51
+ID905481,Matthew King,1988-01-23,37,"98667 Monica Stravenue, Fosterville, VA 49975",Global,No,87.63
+ID528000,Loretta Burnett,1988-01-20,37,"185 Nancy Glen, South Ethan, MN 53307",Global,No,39.15
+ID802099,Maria Holmes,1988-01-18,37,"143 Joseph Isle, Sliema, Malta",Malta,No,78.56
+ID738644,Tim Kelly,1988-01-09,37,"14 Christine Stravenue, Mosta, Malta",Malta,Yes,55.21
+ID228451,Robert Anderson,1988-01-06,37,"61 Kenneth Harbors, Birkirkara, Malta",Malta,Yes,74.61
+ID616668,Justin Richardson,1987-12-02,38,"120 Mary Stream, Valletta, Malta",Malta,No,63.61
+ID146097,Jonathan Coffey,1987-11-13,38,"186 Allison Ramp, Valletta, Malta",Malta,No,52.96
+ID428723,Jacob Pratt,1987-11-12,38,"102 Rachel Well, Mosta, Malta",Malta,No,33.15
+ID421415,Angela Sims,1987-11-10,38,"5 Barnes Village, Birkirkara, Malta",Malta,No,102.06
+ID360297,Sonya Brown,1987-11-06,38,"121 Golden Stravenue, St. Julian's, Malta",Malta,No,111.58
+ID152518,Kimberly Cain,1987-08-16,38,"95 Taylor Stravenue, Birkirkara, Malta",Malta,No,75.93
+ID102675,Lori Nielsen,1987-07-31,38,"80 Cook Summit, Mosta, Malta",Malta,No,47.04
+ID821125,Amy Kaufman,1987-07-30,38,"95 Jessica Plains, Rabat, Malta",Malta,Yes,98.25
+ID635015,Ethan Lewis,1987-07-12,38,"141 Mia Islands, Birkirkara, Malta",Malta,No,116.95
+ID831445,Anthony Harmon,1987-07-07,38,"6 Ruiz Lodge, Mosta, Malta",Malta,No,102.47
+ID573205,Pamela Jordan,1987-05-25,38,"172 Collins Fort, Mosta, Malta",Malta,No,88.82
+ID528307,Maria Webb,1987-04-08,38,"18 Jessica Mountain, Sliema, Malta",Malta,Yes,75.37
+ID270673,Nathan Washington,1987-03-02,38,"160 Johnson Rapids, Sliema, Malta",Malta,No,39.43
+ID529663,Robert Goodman,1986-12-03,39,"33 George Islands, Mdina, Malta",Malta,No,66.18
+ID660693,Jennifer Holmes,1986-10-07,39,"99 Thomas Manor, St. Julian's, Malta",Malta,No,65.13
+ID629071,Billy Hernandez,1986-09-27,39,"192 Harrell Squares, Mdina, Malta",Malta,No,126.61
+ID242528,Raymond Liu,1986-09-16,39,"149 Wells Trail, Rabat, Malta",Malta,No,99.93
+ID106800,Sherry Sloan,1986-09-01,39,"6722 Mario Vista Apt. 705, Davilaton, TX 39058",Global,Yes,120.14
+ID232146,Natasha Harrison,1986-08-27,39,"532 Pruitt Fork, East Richard, NY 44824",Global,No,62.49
+ID456681,Joy Miller,1986-08-20,39,"761 Ruiz Parks Suite 193, Lake Mary, IN 99754",Global,Yes,46.79
+ID843407,Sandra Collins,1986-08-01,39,"130 Mills Bridge, Mosta, Malta",Malta,No,116.32
+ID254613,Michael Villa,1986-07-15,39,"67 Brian Lane, Mosta, Malta",Malta,No,91.04
+ID537166,Leslie Jones,1986-07-01,39,"132 Joe Fields, Sliema, Malta",Malta,No,48.4
+ID382233,Betty Brown,1986-05-26,39,"182 Abbott Villages, Mdina, Malta",Malta,No,57.81
+ID976318,Kathleen Gill,1986-05-01,39,"11 Sandra Burg, Rabat, Malta",Malta,No,67.86
+ID481596,Stacy Gonzalez,1986-03-11,39,"105 Keller Shoal, Rabat, Malta",Malta,No,121.65
+ID340911,Sean Ball,1986-03-03,39,"36 Jonathan Center, St. Julian's, Malta",Malta,No,97.94
+ID129373,Andrew Graham,1986-01-21,39,"90 Olson Circle, Sliema, Malta",Malta,Yes,59.62
+ID203656,Juan Garcia,1985-11-10,40,"191 Reeves Vista, Mdina, Malta",Malta,Yes,78.64
+ID216095,Lisa Lawson,1985-11-05,40,"74 Megan Station, Valletta, Malta",Malta,No,72.3
+ID645998,Amanda Brown,1985-10-02,40,"007 Jesus Junctions, East Jason, MS 97280",Global,No,54.99
+ID844374,Matthew Cruz,1985-09-03,40,"1531 Short Divide Apt. 922, South Theresaburgh, VT 01750",Global,No,61.88
+ID328777,Christopher Jacobs,1985-07-14,40,"166 Anthony Rapid, Mdina, Malta",Malta,No,37.72
+ID435890,Eric Durham,1985-07-07,40,"113 Smith Port, Birkirkara, Malta",Malta,No,80.37
+ID802821,Jerry Cuevas,1985-05-06,40,"129 Jeffrey Course, Mosta, Malta",Malta,No,71.19
+ID383791,Brian Fischer,1985-04-09,40,"105 Schmidt Manors, Valletta, Malta",Malta,No,59.3
+ID924679,Dylan Parker,1985-01-27,40,"51 Palmer Mall, Rabat, Malta",Malta,Yes,71.25
+ID395464,James Moreno,1985-01-24,40,"96 Brown Village, Birkirkara, Malta",Malta,No,80.06
+ID141558,Alison Gallagher,1985-01-09,40,"100 Melody Island, Rabat, Malta",Malta,No,105.58
+ID256541,Lynn Brown,1984-11-24,41,"69 Daniel Green, St. Julian's, Malta",Malta,No,98.23
+ID922656,George Chang,1984-11-08,41,"159 Grant Lights, Rabat, Malta",Malta,Yes,28.13
+ID678990,Victor Hull,1984-09-30,41,"107 Mclean Cove, Sliema, Malta",Malta,No,106.93
+ID267990,John Maldonado,1984-09-12,41,"133 Ethan Garden, Mosta, Malta",Malta,No,96.01
+ID329923,Lisa Blair,1984-09-11,41,"145 Rita Tunnel, St. Julian's, Malta",Malta,No,61.24
+ID809575,Richard Knight,1984-07-09,41,"103 Victor Corner, Mosta, Malta",Malta,No,58.57
+ID827383,Tony Brown,1984-06-29,41,"126 Daniel Lights, St. Julian's, Malta",Malta,No,24.88
+ID273331,Jeanette Thompson,1984-05-30,41,"54 Kyle Knoll, Mosta, Malta",Malta,Yes,84.37
+ID307482,Joseph Mejia,1984-05-02,41,"142 Mcdaniel Lights, Birkirkara, Malta",Malta,No,41.63
+ID653517,Patricia Conner,1984-04-29,41,"44 Mary Hill, Sliema, Malta",Malta,Yes,106.5
+ID430050,Diana Powell,1984-04-18,41,"63 Smith Field, Birkirkara, Malta",Malta,No,81.07
+ID335100,Katie Greene,1984-04-08,41,"85 Jenna Brooks, Rabat, Malta",Malta,No,85.3
+ID535260,Kelly Cameron,1984-04-08,41,"48 Harris Branch, Mosta, Malta",Malta,No,116.8
+ID734633,Catherine Phillips,1984-03-07,41,"189 Lauren Villages, St. Julian's, Malta",Malta,No,115.56
+ID776379,Kayla Williams,1984-02-19,41,"136 Joyce Harbors, St. Julian's, Malta",Malta,No,34.39
+ID183340,Sandra Gardner,1984-02-15,41,"673 Leah Radial, Port Coreyburgh, DC 04143",Global,No,48.83
+ID944548,Maria Taylor,1984-02-10,41,"96 Wilkinson Fort, Mdina, Malta",Malta,No,85.07
+ID954405,Andrea Mahoney,1984-02-03,41,"150 Margaret Creek, Mdina, Malta",Malta,Yes,78.42
+ID612377,Anthony Solomon,1984-01-20,41,"73 Hampton Green, Birkirkara, Malta",Malta,Yes,93.41
+ID491574,Bradley Young,1983-12-30,42,"3982 Emma Track, West Billy, MD 75393",Global,No,48.55
+ID661422,Jessica Chavez,1983-10-21,42,"192 Christian Union, Valletta, Malta",Malta,No,57.42
+ID825264,Jonathan Kennedy,1983-07-11,42,"39 Charles Way, Mosta, Malta",Malta,No,79.03
+ID673194,Linda Hernandez,1983-07-05,42,"144 Williams Springs, Mosta, Malta",Malta,No,75.4
+ID998722,Timothy Rogers,1983-06-17,42,"25 Daniel Centers, Sliema, Malta",Malta,No,155.42
+ID148245,Taylor Nelson,1983-05-28,42,"153 Burns Squares, St. Julian's, Malta",Malta,No,49.85
+ID897655,Kayla Rodriguez,1983-05-05,42,"108 Eduardo Creek, Mdina, Malta",Malta,No,98.91
+ID378412,Marc Pearson,1983-04-17,42,"159 Darryl Bridge, St. Julian's, Malta",Malta,Yes,43.66
+ID447240,Kylie Alvarez,1983-03-28,42,"123 Andre View, Valletta, Malta",Malta,No,20.0
+ID175544,Willie Pena,1983-03-27,42,"956 Dalton Stravenue Apt. 634, Anthonyport, VT 76226",Global,No,137.58
+ID391554,Cheryl Jones,1983-03-20,42,"103 Emily Squares, St. Julian's, Malta",Malta,No,86.34
+ID722956,Zachary Obrien,1983-02-19,42,"15 Eric Drives, Rabat, Malta",Malta,Yes,86.28
+ID780412,Brian Anderson,1983-02-15,42,"91 Johnson Branch, Rabat, Malta",Malta,No,129.27
+ID140909,Leslie Smith,1983-01-13,42,"113 Suzanne Track Suite 558, West Kevinview, IL 50164",Global,No,78.43
+ID120649,John Acosta,1982-12-27,43,"177 Justin Green, Valletta, Malta",Malta,No,80.7
+ID406732,Lori Hernandez,1982-12-13,43,"6279 Nunez Plaza, Rachelstad, AK 05492",Global,No,69.3
+ID691385,Brendan Kim,1982-09-30,43,"152 Hernandez Rue, Birkirkara, Malta",Malta,No,66.49
+ID748105,Eugene Pitts,1982-08-09,43,"148 Richard Walks, Mdina, Malta",Malta,Yes,71.56
+ID829652,Brittany Bridges,1982-07-10,43,"15 Tammie Passage, Sliema, Malta",Malta,No,99.71
+ID457679,Sarah Perez,1982-05-14,43,"926 Owens Ford, Lake Christopherland, KS 98361",Global,Yes,39.39
+ID970038,Kristy Cox,1982-05-06,43,"31 Wallace Trace, Birkirkara, Malta",Malta,No,73.25
+ID302313,Bryan Vazquez,1982-04-30,43,"13 Sarah Throughway, Mdina, Malta",Malta,No,114.66
+ID825375,Dennis Meyer,1982-04-04,43,"9588 Alexis Villages Apt. 842, Williamstown, NH 71776",Global,No,73.07
+ID977976,Michelle Davis,1982-02-15,43,"83 Susan Points, St. Julian's, Malta",Malta,No,34.44
+ID903075,Danny Salinas,1982-02-06,43,"65 Allen Hill, Sliema, Malta",Malta,No,20.0
+ID460317,David Harvey,1982-01-23,43,"7 Flores Falls, Mosta, Malta",Malta,No,90.53
+ID824862,William Keller,1982-01-22,43,"9358 Destiny Village, Curtismouth, KY 87287",Global,No,41.19
+ID551483,Tommy Smith,1982-01-17,43,"77 Price Port, Mdina, Malta",Malta,Yes,86.51
+ID335974,Mr. Jay Finley DVM,1982-01-05,43,"2 Jennifer Expressway, Mosta, Malta",Malta,Yes,81.02
+ID503273,Joshua Gonzalez,1982-01-04,43,"186 Clayton Cliff, Valletta, Malta",Malta,No,105.69
+ID273839,Paula Miller,1982-01-03,43,"170 Lewis Green, Sliema, Malta",Malta,No,88.93
+ID888297,David Thompson,1981-09-28,44,"154 Scott Green, Rabat, Malta",Malta,No,78.64
+ID576550,Christine Johnson,1981-09-11,44,"129 Michael Gardens, Birkirkara, Malta",Malta,No,55.97
+ID546194,Kelly Johnson,1981-08-28,44,"54 Laura Crescent, Rabat, Malta",Malta,No,82.94
+ID189887,Ryan Walsh,1981-08-09,44,"117 Mccullough Springs, Mosta, Malta",Malta,No,63.94
+ID540592,Linda Carey,1981-08-09,44,"81 Erin Crossing, Mdina, Malta",Malta,No,153.76
+ID361403,Joseph Warren,1981-07-11,44,"172 Alexander Unions, Mosta, Malta",Malta,Yes,43.26
+ID778648,Sandy Hendricks,1981-07-05,44,"121 Garrett Mission, Sliema, Malta",Malta,No,45.2
+ID310476,Laura Abbott,1981-05-30,44,"30 Brown Pike, Rabat, Malta",Malta,No,89.62
+ID587483,Brittney Edwards,1981-04-30,44,"138 Tracey Lake, Valletta, Malta",Malta,No,95.99
+ID260961,Danielle Anderson,1981-04-17,44,"131 Kevin Village, Mosta, Malta",Malta,Yes,142.28
+ID702452,Christian Woods,1981-03-21,44,"100 Alexis Street, Sliema, Malta",Malta,No,107.69
+ID425493,Rebecca Roberson,1981-03-15,44,"108 Wilkinson Forest, Rabat, Malta",Malta,No,53.28
+ID525989,William Larson,1981-03-10,44,"0237 Martinez Land Apt. 519, East Jeffreyfurt, DC 67064",Global,No,98.05
+ID424088,Joshua Bowers,1981-03-01,44,"169 Collins Mill, Mdina, Malta",Malta,No,89.77
+ID558060,Emily Rivers,1980-11-28,45,"984 Serrano Center, Pierceview, VT 14847",Global,No,118.73
+ID102576,Lindsay Brown,1980-11-16,45,"8 Robin Branch, St. Julian's, Malta",Malta,Yes,86.19
+ID277850,Katie Miller,1980-11-11,45,"129 Tony Lane, Mosta, Malta",Malta,No,64.43
+ID442816,Jenna Kelly,1980-10-07,45,"57094 Koch Isle, Kyleshire, NM 68703",Global,Yes,56.06
+ID989112,Anna Alexander,1980-08-19,45,"33 Sawyer Village, Mosta, Malta",Malta,No,97.56
+ID698140,Tammy Barnes,1980-06-15,45,"47 Peters Extensions, St. Julian's, Malta",Malta,No,101.2
+ID877479,Aaron Graves,1980-06-01,45,"102 Graves Gateway, Rabat, Malta",Malta,No,69.17
+ID287200,Andrew Thomas,1980-05-22,45,"58 Ball Prairie, Mdina, Malta",Malta,No,77.48
+ID875017,Michael Dodson,1980-05-16,45,"80 Hannah Village, Birkirkara, Malta",Malta,No,69.93
+ID987891,Zachary Mcgrath,1980-05-04,45,"76 Martin Knoll, Valletta, Malta",Malta,No,97.39
+ID997517,Anthony Phelps,1980-03-27,45,"185 Butler Mountains, Sliema, Malta",Malta,No,99.06
+ID962957,Thomas Davis,1980-02-06,45,"127 Cathy Roads, Mosta, Malta",Malta,Yes,100.41
+ID737802,Daisy Garcia,1980-02-04,45,"183 Christine Summit, Sliema, Malta",Malta,Yes,120.87
+ID806256,Alexis Steele,1980-01-21,45,"185 Robinson Key, Mosta, Malta",Malta,No,55.44
+ID828012,Benjamin Williams,1979-12-09,46,"10 Wells Extension, Birkirkara, Malta",Malta,No,116.65
+ID157339,Christopher Smith,1979-11-21,46,"14 Jennifer Lock, St. Julian's, Malta",Malta,No,99.35
+ID287813,Scott Nash,1979-11-15,46,"151 Kennedy Drive, St. Julian's, Malta",Malta,No,74.66
+ID443673,Joshua Cox,1979-09-24,46,"176 Schultz Rapid, Mosta, Malta",Malta,No,50.3
+ID100973,Nichole Guerrero DDS,1979-09-20,46,"196 Jason Estate, Mosta, Malta",Malta,No,64.29
+ID699334,Jody Holden,1979-08-17,46,"132 Emily Landing, Mosta, Malta",Malta,No,128.6
+ID852442,Marie Wilson,1979-08-16,46,"76 Mandy Extensions, Valletta, Malta",Malta,Yes,89.64
+ID449588,Michael Turner,1979-07-07,46,"163 Kathy Overpass, Birkirkara, Malta",Malta,No,35.58
+ID155641,Anthony Hernandez,1979-06-01,46,"149 Julie Gateway, Birkirkara, Malta",Malta,No,101.41
+ID222957,Brett Snow,1979-05-10,46,"183 Huang Village, Valletta, Malta",Malta,No,111.91
+ID476324,Christopher Hobbs,1979-05-02,46,"20 Morgan Passage, Mosta, Malta",Malta,Yes,106.09
+ID260956,Peter Ellis,1979-04-09,46,"062 Marie Trail Apt. 017, Patriciaberg, CA 24067",Global,No,123.91
+ID655066,Melinda Palmer,1979-03-21,46,"82 Russell Spurs, Rabat, Malta",Malta,No,127.99
+ID769471,Aaron Liu,1979-03-16,46,"92 Eric Fork, Rabat, Malta",Malta,No,47.2
+ID336223,Mr. Thomas Olsen,1979-03-01,46,"16 Olivia Turnpike, Rabat, Malta",Malta,No,67.74
+ID253757,Brittany Mooney,1979-02-27,46,"109 Gerald Mews, St. Julian's, Malta",Malta,No,121.41
+ID950663,Rachael Cochran,1979-02-15,46,"33 Cruz Ramp, Mdina, Malta",Malta,Yes,70.47
+ID307819,Ryan Sullivan,1979-02-12,46,"87 Michelle Meadow, Valletta, Malta",Malta,No,63.87
+ID726069,Kimberly Griffin,1979-01-20,46,"2395 Benton Junctions, North Robert, AK 40294",Global,Yes,65.95
+ID651417,Amanda Turner,1979-01-09,46,"136 Jeffrey Shoal, St. Julian's, Malta",Malta,No,48.46
+ID531716,Sarah Pitts,1978-10-30,47,"79 Logan Shoals, Valletta, Malta",Malta,No,29.08
+ID967661,Jonathan Brooks,1978-10-11,47,"70 Washington Forges, Mdina, Malta",Malta,No,100.82
+ID156405,Gregory Kelley,1978-09-18,47,"63 Cruz Stravenue, Mdina, Malta",Malta,No,61.9
+ID698101,Nancy Powell,1978-09-02,47,"46 Gomez Causeway, St. Julian's, Malta",Malta,No,102.36
+ID775081,Shawn Gonzalez,1978-09-02,47,"3285 Sabrina Port, Troyside, KY 46427",Global,No,65.65
+ID281944,Jamie Sanchez,1978-09-01,47,"32453 Walker Lodge Suite 222, West Steven, WI 59819",WI 59819,No,63.3
+ID177490,Jessica Davis,1978-08-04,47,"72 Contreras Keys, Valletta, Malta",Malta,Yes,100.69
+ID780031,Austin Watson,1978-08-03,47,"129 William Rapids, Birkirkara, Malta",Malta,Yes,76.8
+ID731192,Gloria Green,1978-07-30,47,"176 Teresa Motorway, Rabat, Malta",Malta,No,83.37
+ID779267,Stephen Scott,1978-06-14,47,"166 Christopher Turnpike, Valletta, Malta",Malta,No,54.37
+ID853648,Norma Reynolds,1978-06-11,47,"15 Phillip Grove, Valletta, Malta",Malta,No,101.35
+ID565580,Kaitlyn Soto,1978-03-31,47,"12198 Kathleen Burgs, Powellmouth, AK 22106",Global,No,50.3
+ID213366,Richard Taylor,1978-03-07,47,"110 Alyssa Vista, Birkirkara, Malta",Malta,No,78.03
+ID289181,Christopher Sanchez,1978-01-19,47,"745 Jon Garden, Port Andrewville, SC 98649",Global,No,77.69
+ID973001,Brianna Hernandez,1977-12-30,48,"164 Reynolds Plaza, Mdina, Malta",Malta,No,32.3
+ID815070,Matthew Morgan,1977-12-19,48,"146 Lawrence Causeway, Rabat, Malta",Malta,Yes,20.0
+ID170521,Kimberly Mcdaniel,1977-12-10,48,"66 Bradley Flats, Rabat, Malta",Malta,No,154.68
+ID829139,Nancy Mitchell,1977-11-07,48,"182 Smith Coves, Sliema, Malta",Malta,No,99.74
+ID293108,Pamela Leonard,1977-10-28,48,"68 Mitchell Views, Valletta, Malta",Malta,No,172.01
+ID255714,Miss Stacey Flores,1977-10-11,48,"23 Rodney Extensions, Rabat, Malta",Malta,Yes,139.93
+ID707404,Benjamin Rodgers,1977-10-10,48,"185 Christine Ranch, Birkirkara, Malta",Malta,No,49.46
+ID635227,Lori Jackson,1977-10-01,48,"82 Horn Loaf, St. Julian's, Malta",Malta,No,113.62
+ID627144,Joseph Wood,1977-09-26,48,"82 Michelle Ford, Mdina, Malta",Malta,No,109.33
+ID960223,Thomas Osborne,1977-08-23,48,"90 Stephanie Run, Mdina, Malta",Malta,No,120.29
+ID933503,Holly Cox,1977-07-22,48,"69 Vaughn Village, Rabat, Malta",Malta,No,101.0
+ID799881,Jacob Harvey,1977-06-21,48,"5934 Byrd Shore Apt. 297, Morsechester, TN 84617",Global,Yes,87.81
+ID401295,Kimberly Baird,1977-06-07,48,"179 Hernandez Parkways, Sliema, Malta",Malta,No,56.22
+ID171003,Michael Kim,1977-06-04,48,"142 Mckay Stravenue, Mdina, Malta",Malta,Yes,116.95
+ID363587,Michael Martinez,1977-05-31,48,"158 Dustin Point, Mosta, Malta",Malta,No,63.84
+ID604760,William Chavez,1977-05-30,48,"86 Mallory Spring, Mosta, Malta",Malta,No,69.36
+ID393024,Shawn Lewis,1977-05-21,48,"623 Sullivan Alley, Amyton, ND 31113",Global,No,104.82
+ID494538,Dennis Gill,1977-04-08,48,"187 Lindsey Mission, St. Julian's, Malta",Malta,No,84.26
+ID273561,Vanessa Simpson,1977-04-01,48,"84 Rivas Groves, St. Julian's, Malta",Malta,No,82.18
+ID125161,Amanda Walker,1977-03-06,48,"2 Thomas Village, Mdina, Malta",Malta,No,136.65
+ID458241,Andrew Garcia,1977-03-01,48,"85 Timothy Ridge, Valletta, Malta",Malta,No,58.83
+ID832846,Richard Singleton,1977-02-07,48,"168 Deborah Ridges, Mdina, Malta",Malta,Yes,111.88
+ID906452,Mr. Michael Stewart,1977-02-03,48,"144 Crystal Gardens, Birkirkara, Malta",Malta,Yes,59.05
+ID401662,Brett Clark,1977-01-27,48,"80 Dunn Fields, Sliema, Malta",Malta,No,93.23
+ID818737,Allison Walker,1977-01-17,48,"107 Denise Canyon, Sliema, Malta",Malta,No,115.97
+ID464590,Susan Warren,1976-11-26,49,"79 Moreno Pine, St. Julian's, Malta",Malta,No,99.28
+ID661196,Tyler Delacruz,1976-11-14,49,"165 Joshua Flats, St. Julian's, Malta",Malta,No,66.65
+ID552734,Leslie Williams,1976-11-06,49,"31 Rachel Cape, Sliema, Malta",Malta,No,31.99
+ID949004,Victoria Mccullough,1976-10-24,49,"88 Murphy Wells, St. Julian's, Malta",Malta,No,57.3
+ID659988,Sherri Beasley,1976-10-21,49,"73 Allison Hollow, St. Julian's, Malta",Malta,No,36.69
+ID698747,Daniel Davis,1976-10-16,49,"7959 Curtis Walk Suite 584, Hollyfurt, MO 04977",Global,Yes,78.49
+ID798416,Ashley Miller,1976-09-28,49,"129 Ryan Stravenue, Rabat, Malta",Malta,No,84.68
+ID223367,Kelly Gonzales,1976-08-31,49,"102 Michael Views, Sliema, Malta",Malta,No,60.43
+ID335384,Tyler Mcbride,1976-08-15,49,"591 Chase Unions, New James, AK 21297",Global,No,35.28
+ID652803,Bryan Young,1976-08-06,49,"90 Graves Run, Mdina, Malta",Malta,Yes,50.91
+ID536708,Julie Roberts,1976-06-16,49,"144 Mark Green, Mosta, Malta",Malta,No,45.24
+ID429716,Joshua Ortega,1976-06-10,49,"119 Allison Row, Mosta, Malta",Malta,No,60.37
+ID709745,Sara Beard,1976-05-27,49,"166 Krueger Fields, St. Julian's, Malta",Malta,No,80.36
+ID668950,Michele Jones,1976-05-09,49,"33389 Brian Forest, South Jordanview, NE 32858",Global,No,119.7
+ID705337,Dominique Lewis,1976-03-04,49,"125 Martin Square, St. Julian's, Malta",Malta,No,101.91
+ID878499,Rachel Ingram,1976-02-25,49,"128 Carter Burg, Sliema, Malta",Malta,Yes,84.17
+ID471205,Kelli Murphy,1976-02-20,49,"119 Guerrero Locks, Birkirkara, Malta",Malta,No,100.73
+ID444238,Crystal Hodge,1976-02-01,49,"193 Victoria Station, Sliema, Malta",Malta,Yes,77.93
+ID253389,Jessica Gould,1976-01-15,49,"51 Lee Ways, Sliema, Malta",Malta,No,28.21
+ID564433,Melissa Ramsey,1976-01-04,49,"70 Baker Island, St. Julian's, Malta",Malta,No,117.17
+ID914097,Kristin Schroeder,1975-11-14,50,"145 Alvarez Landing, Sliema, Malta",Malta,No,100.04
+ID821075,Adrian Horne,1975-10-28,50,"78 Keller Mill, Birkirkara, Malta",Malta,No,79.98
+ID969719,Jeremy Hodge,1975-10-13,50,"33256 Jacob Roads, Kimstad, WI 62336",Global,No,81.31
+ID388033,Evelyn Campbell,1975-09-04,50,"79 Justin Summit, Valletta, Malta",Malta,No,31.51
+ID229763,Joseph Armstrong,1975-08-31,50,"80 Willis Mountains, St. Julian's, Malta",Malta,No,44.25
+ID412050,Ronald Lester Jr.,1975-07-12,50,"18 Martinez Roads, Mosta, Malta",Malta,Yes,85.22
+ID771711,Victoria Miller,1975-07-05,50,"160 Velez Mountains, Mosta, Malta",Malta,Yes,62.2
+ID237932,Nathan Owens,1975-06-14,50,"191 Black Island, Mdina, Malta",Malta,No,85.55
+ID518785,Lisa Zamora,1975-06-05,50,"132 Daniel Stream, Valletta, Malta",Malta,No,104.17
+ID109289,Steven Hendricks,1975-05-04,50,"327 Erin Spur, Johnsonmouth, MD 17640",Global,No,133.76
+ID518505,James Branch,1975-03-20,50,"72 Jennifer Heights, St. Julian's, Malta",Malta,No,125.06
+ID558263,David Warner,1975-03-08,50,"73 David Center, Birkirkara, Malta",Malta,No,72.83
+ID315736,Dennis Martin,1975-01-14,50,"76 Danielle Hill, Mdina, Malta",Malta,No,91.65
+ID896625,Ruth Molina,1974-12-30,51,"76 Penny Rapids, Rabat, Malta",Malta,No,78.87
+ID442072,Robert Morrison,1974-12-21,51,"30 Lauren Walks, Valletta, Malta",Malta,Yes,121.13
+ID542957,David Gibson,1974-12-04,51,"97 Fernandez Fields, Sliema, Malta",Malta,No,66.07
+ID612619,Kurt Schneider Jr.,1974-12-01,51,"95774 Jensen Place, Deanville, CT 67507",Global,No,106.52
+ID891789,Daniel Mcknight,1974-11-24,51,"70 Grimes Landing, Valletta, Malta",Malta,No,64.38
+ID398648,Gabriel Lee,1974-11-21,51,"87 Lindsay Islands, Mosta, Malta",Malta,Yes,120.43
+ID135084,Brianna Hernandez,1974-11-06,51,"163 Jacob Mills, Birkirkara, Malta",Malta,No,53.32
+ID589389,Mr. Ryan Craig,1974-11-04,51,"1821 Ayala Run Apt. 022, New Melindatown, WI 76850",Global,No,47.75
+ID809040,Melissa Long,1974-10-21,51,"22 Atkinson Via, Sliema, Malta",Malta,No,114.34
+ID132408,Mark Rangel,1974-10-20,51,"028 John Track, East Patrickton, FL 57534",Global,No,115.24
+ID819508,Jennifer Lang,1974-10-12,51,"140 Alice Via, Valletta, Malta",Malta,No,20.0
+ID635148,Crystal Lynch,1974-10-06,51,"38 Desiree Groves, Birkirkara, Malta",Malta,Yes,86.06
+ID886222,Jason Murphy,1974-10-01,51,"65 Humphrey Fork, St. Julian's, Malta",Malta,No,99.21
+ID768446,Michael Savage,1974-09-29,51,"172 Gilmore Spring, Valletta, Malta",Malta,Yes,119.17
+ID382593,Kathy Bryant,1974-09-07,51,"94 Travis Crest, Sliema, Malta",Malta,No,20.47
+ID222284,Alicia Gibson,1974-08-30,51,"170 Sara Highway, Mdina, Malta",Malta,No,62.58
+ID198671,Nancy Smith,1974-07-28,51,"63 Bartlett Ford, Sliema, Malta",Malta,No,77.26
+ID304506,Spencer Davis,1974-07-26,51,"108 Jacobson Streets, Valletta, Malta",Malta,No,154.11
+ID177163,Richard Diaz,1974-07-20,51,"155 Carter Islands, Birkirkara, Malta",Malta,No,48.78
+ID141437,Diana Tate,1974-06-22,51,"177 Newman Crest, Sliema, Malta",Malta,No,20.0
+ID591047,Dana Pham,1974-06-15,51,"153 Frey Lodge, Sliema, Malta",Malta,No,112.54
+ID542622,Susan Flores,1974-06-08,51,"61 Jacob Well, Mosta, Malta",Malta,Yes,107.04
+ID490231,Matthew Harmon,1974-05-30,51,"82 Thornton Isle, Sliema, Malta",Malta,Yes,144.65
+ID281834,Erin Alexander,1974-05-20,51,"117 Bobby Station, Sliema, Malta",Malta,No,39.94
+ID320128,Jonathan Hendricks,1974-05-13,51,"91596 Derrick Landing, Lake Maria, MT 73182",Global,No,58.77
+ID425099,Jeffrey Murphy,1974-05-13,51,"17 Christina Path, Sliema, Malta",Malta,No,91.15
+ID935390,Kayla Fox,1974-04-24,51,"98 Cruz Grove, Mosta, Malta",Malta,No,95.36
+ID778328,Cynthia Carpenter,1974-04-19,51,"59 Williams Knolls, St. Julian's, Malta",Malta,No,48.88
+ID827433,Barbara Nelson,1974-04-08,51,"68 Anthony Locks, Mosta, Malta",Malta,No,72.84
+ID816325,Clifford Stewart,1974-03-28,51,"98 Kenneth Field, Valletta, Malta",Malta,No,54.15
+ID713071,Rodney Roberts MD,1974-03-13,51,"174 Sarah Fields, Mdina, Malta",Malta,Yes,45.54
+ID770250,Tiffany Taylor,1974-03-10,51,"196 Devin Road, St. Julian's, Malta",Malta,No,132.72
+ID373631,April Clarke,1974-02-18,51,"35 Newton Estates, Mdina, Malta",Malta,No,81.88
+ID477598,Ryan Mendoza,1974-02-10,51,"82 Dominguez Stream, St. Julian's, Malta",Malta,No,38.24
+ID419839,Pamela Keith,1974-01-27,51,"107 Smith Hills, Valletta, Malta",Malta,Yes,79.9
+ID236821,Crystal Myers,1974-01-18,51,"149 Knight Path, Birkirkara, Malta",Malta,No,84.2
+ID480546,Amanda Perez,1974-01-14,51,"72 Booker Coves, Sliema, Malta",Malta,No,102.8
+ID960360,Dr. Christopher Garcia MD,1974-01-08,51,"193 Woods Burg, Valletta, Malta",Malta,No,131.14
+ID639454,Angelica Baker,1974-01-07,51,"165 Michael Track, Rabat, Malta",Malta,No,58.73
+ID253614,Austin Cardenas,1973-12-19,52,"56 Leah Brooks, Rabat, Malta",Malta,No,74.69
+ID918729,Nicholas Rodriguez,1973-12-10,52,"52 Isaiah Motorway, Birkirkara, Malta",Malta,Yes,144.54
+ID343318,Amy Gregory,1973-11-28,52,"10 Hamilton Mountains, St. Julian's, Malta",Malta,No,65.17
+ID253852,Jasmine Jones,1973-11-18,52,"140 Rachel Haven, Rabat, Malta",Malta,Yes,55.74
+ID291871,Aaron Gutierrez,1973-11-16,52,"130 Nancy Valley, Birkirkara, Malta",Malta,No,88.83
+ID869562,Jennifer Bender,1973-11-08,52,"140 Harmon Lock, Mdina, Malta",Malta,No,61.85
+ID991591,Zachary Reyes,1973-11-05,52,"4261 Lee Isle, Murphymouth, ME 01013",Global,No,64.53
+ID694616,Tracy Hodges,1973-10-16,52,"37 Carter River, Birkirkara, Malta",Malta,No,67.98
+ID321023,Eileen Phillips,1973-09-26,52,"184 Melendez Plaza, Valletta, Malta",Malta,No,37.23
+ID860938,Angela Robinson,1973-09-25,52,"77 Amy Trace, Birkirkara, Malta",Malta,No,98.81
+ID404474,Christopher Molina,1973-09-14,52,"6064 Bowers Prairie, Helenshire, AR 52355",Global,No,57.6
+ID630877,Benjamin Cruz,1973-09-09,52,"61 Tyler Forge, Valletta, Malta",Malta,Yes,87.88
+ID940146,Douglas Mccall,1973-08-18,52,"319 Christopher Tunnel, Debrafort, NY 95788",Global,Yes,110.35
+ID496573,James Torres,1973-08-12,52,"182 Miles Crescent, Mosta, Malta",Malta,No,74.89
+ID251581,Jared Davila,1973-07-28,52,"94 Webb Plain, Mdina, Malta",Malta,No,75.93
+ID517172,Patricia Snyder,1973-07-05,52,"186 Kenneth Circles, Mdina, Malta",Malta,No,20.0
+ID589000,Andrew Carpenter,1973-06-17,52,"104 Atkinson Meadow, Birkirkara, Malta",Malta,No,33.0
+ID813056,Michael Watts,1973-05-31,52,"812 Lisa Valleys Apt. 419, Darinberg, DC 66277",Global,No,45.66
+ID226699,Patricia Ramirez,1973-05-16,52,"95 Kimberly Lock, Birkirkara, Malta",Malta,No,68.17
+ID737490,Terry Summers,1973-05-05,52,"82 Crawford Trail, Valletta, Malta",Malta,No,92.17
+ID123655,Sarah Clark,1973-05-04,52,"123 Gilbert Knolls, Mdina, Malta",Malta,Yes,31.49
+ID976354,Justin Ford,1973-04-05,52,"58 Barnes Canyon, Mosta, Malta",Malta,No,92.69
+ID938822,Alexandra Prince,1973-03-25,52,"106 Wiley Loop, Birkirkara, Malta",Malta,No,132.76
+ID743710,Shari Davis,1973-03-18,52,"97 Jaclyn Forks, Sliema, Malta",Malta,No,91.35
+ID619648,Kristen Brown,1973-03-12,52,"109 Joanne Neck, St. Julian's, Malta",Malta,Yes,38.53
+ID960640,Brenda Sims,1973-03-11,52,"7529 Julie Ford Apt. 779, Moranfort, ND 02319",Global,No,77.08
+ID444864,Joseph Kane,1973-02-14,52,"196 Jason Alley, St. Julian's, Malta",Malta,No,161.38
+ID931469,Deanna Johnson,1973-01-23,52,"109 Duncan River, Sliema, Malta",Malta,No,98.32
+ID727282,Andrea Gonzalez,1973-01-18,52,"89 Zavala Ranch, Sliema, Malta",Malta,No,51.78
+ID177670,Gwendolyn Stewart,1973-01-15,52,"109 Tran Common, Rabat, Malta",Malta,No,124.93
+ID774996,Christina Kim,1972-12-29,53,"144 Courtney Islands, Mdina, Malta",Malta,Yes,147.92
+ID965180,Blake Roberson,1972-12-12,53,"53571 Morton Stream Suite 292, North Suzannechester, SC 14023",Global,No,49.71
+ID224348,Patrick Ingram,1972-12-12,53,"143 Torres Corners, Rabat, Malta",Malta,Yes,98.32
+ID485099,Kelly Edwards,1972-11-26,53,"92 Desiree Divide, Sliema, Malta",Malta,No,50.21
+ID159599,Christine Grant,1972-11-20,53,"194 Heather Estate, Birkirkara, Malta",Malta,No,57.27
+ID854150,Amanda Parker,1972-11-19,53,"79 Brandon Mountain, Valletta, Malta",Malta,No,102.99
+ID933620,Shannon Baker,1972-11-15,53,"47 Cheryl Plains, Mosta, Malta",Malta,No,76.02
+ID605385,Sandra Ward,1972-11-13,53,"111 Calhoun Street, Valletta, Malta",Malta,No,64.24
+ID759734,Austin Rojas,1972-11-12,53,"30 Jaclyn Lodge, Birkirkara, Malta",Malta,No,83.77
+ID868141,Jessica Aguilar,1972-11-08,53,"10681 Christopher Crescent, Michaelchester, WV 70399",Global,No,118.94
+ID377062,Jeremiah Vasquez,1972-11-04,53,"46 Robert Mission, Valletta, Malta",Malta,Yes,91.96
+ID705821,Pamela Adams,1972-10-17,53,"51 Reyes Radial, St. Julian's, Malta",Malta,Yes,41.74
+ID127357,John Byrd,1972-10-15,53,"10 Amber Pine, Mosta, Malta",Malta,No,100.04
+ID872341,Timothy Walker,1972-10-15,53,"54 Cannon Skyway, Mdina, Malta",Malta,No,86.69
+ID560096,Melissa Mendez,1972-10-02,53,"197 Lewis Shores, Birkirkara, Malta",Malta,No,92.96
+ID820291,Jessica Kelly,1972-09-27,53,"143 Martin Orchard, Sliema, Malta",Malta,No,55.45
+ID444252,Sabrina Allen,1972-09-26,53,"85 Paul Trace, Sliema, Malta",Malta,No,100.72
+ID294766,Christopher Higgins,1972-09-17,53,"103 Michael Crossing, Mdina, Malta",Malta,No,66.16
+ID532224,Kelsey Vega,1972-09-10,53,"4 Johnson Village, Rabat, Malta",Malta,No,129.15
+ID142727,Kevin Brown,1972-09-07,53,"70 Jason Springs, St. Julian's, Malta",Malta,Yes,64.48
+ID839724,John Morales,1972-08-30,53,"13 Davies Forks, Valletta, Malta",Malta,No,72.02
+ID924419,Eduardo Graham,1972-08-28,53,"9 Mccarty Tunnel, Sliema, Malta",Malta,No,74.11
+ID756924,Corey Perkins,1972-08-28,53,"158 Amber Plains, Mosta, Malta",Malta,No,96.51
+ID358552,David Schultz,1972-08-23,53,"121 Olson Burgs, Birkirkara, Malta",Malta,Yes,30.61
+ID985439,Taylor Baker,1972-08-13,53,"29 Mclaughlin Plain, Valletta, Malta",Malta,No,96.95
+ID702393,Sandra Russell,1972-08-10,53,"126 Andre Roads, Valletta, Malta",Malta,No,39.96
+ID906882,Melissa Martinez,1972-08-08,53,"6 Tara Hill, Mosta, Malta",Malta,No,116.59
+ID938273,Brian Thomas,1972-08-07,53,"141 James Canyon, Sliema, Malta",Malta,No,58.83
+ID535248,Stephen Brown,1972-08-02,53,"37 Walter Field, Sliema, Malta",Malta,No,126.56
+ID141147,Russell Richards,1972-07-17,53,"39 Aguirre Crest, St. Julian's, Malta",Malta,Yes,49.51
+ID473450,Thomas Johnson,1972-07-09,53,"189 Bright Underpass, Birkirkara, Malta",Malta,No,43.47
+ID870660,Deanna Lee,1972-06-27,53,"32 Noble Roads, Mdina, Malta",Malta,Yes,77.8
+ID246529,Grace Rocha,1972-06-19,53,"99 Grimes Trafficway, Sliema, Malta",Malta,No,62.85
+ID664235,Stephanie Sanchez,1972-06-12,53,"104 Gillespie Orchard, Mosta, Malta",Malta,No,96.85
+ID143581,Charles King,1972-06-10,53,"60 Anne Rue, Rabat, Malta",Malta,No,121.27
+ID621324,Kelly Stevens,1972-06-07,53,"21 Tina Rue, Valletta, Malta",Malta,No,97.3
+ID483618,Kim Brown,1972-06-04,53,"036 Ochoa Underpass Suite 942, East Matthew, WI 29590",Global,No,54.71
+ID942917,Brenda Gibson,1972-05-17,53,"156 Davis Light, Birkirkara, Malta",Malta,No,101.73
+ID351608,Jeffrey Bauer,1972-05-14,53,"149 Anthony Walks, Rabat, Malta",Malta,No,74.66
+ID952149,Donna Reese,1972-05-01,53,"123 Joy Square, Rabat, Malta",Malta,Yes,150.61
+ID542072,Maria Daniels,1972-04-24,53,"42 Miles Creek, Rabat, Malta",Malta,Yes,111.97
+ID990975,Jade Stewart,1972-04-20,53,"86371 Eric Highway, West Catherine, NC 53828",Global,No,47.82
+ID966810,Emily Guerra,1972-04-18,53,"168 Morrison Plaza, Mdina, Malta",Malta,No,22.64
+ID549319,Jennifer Bates,1972-04-07,53,"4960 Corey Fords, New Meredithbury, NC 57404",Global,No,83.11
+ID330155,Jacqueline Griffith,1972-04-04,53,"42 Miller Locks, Mosta, Malta",Malta,No,98.89
+ID856731,Carol Morris DVM,1972-04-02,53,"83029 House Knoll, Barbaramouth, FL 65433",Global,No,108.93
+ID919424,Mrs. Caitlin Hall,1972-03-29,53,"24 Wendy River, Mdina, Malta",Malta,No,63.34
+ID565343,Isaiah Shaw,1972-03-28,53,"40 Cooper Flats, Birkirkara, Malta",Malta,No,101.2
+ID741220,Andrew Johnson,1972-03-27,53,"97 Daniel Spring, Mdina, Malta",Malta,Yes,60.19
+ID759227,Jessica Castillo,1972-03-16,53,"149 Watson Island, Mosta, Malta",Malta,No,48.28
+ID649486,Holly Bailey,1972-03-02,53,"32 Caitlin Harbors, Valletta, Malta",Malta,No,86.44
+ID651103,Breanna Holloway,1972-02-24,53,"54 Hernandez Mews, Mosta, Malta",Malta,No,113.29
+ID596942,Angel Guerrero,1972-02-24,53,"153 Martha Point, Sliema, Malta",Malta,Yes,94.08
+ID153704,Deborah Lopez,1972-02-09,53,"8862 Wilson Extension Apt. 747, Port Allenbury, UT 89937",Global,No,71.77
+ID368642,Cody Lam,1972-02-08,53,"149 Torres Mountains, Mosta, Malta",Malta,No,54.7
+ID547049,Carrie Woods,1972-02-08,53,"116 Garrett Inlet, Mdina, Malta",Malta,No,76.41
+ID377568,Christina Mcdonald,1972-02-07,53,"61 Webb Vista, Sliema, Malta",Malta,No,36.93
+ID123100,Angela Yates,1972-02-04,53,"103 Jerry Trail, Mdina, Malta",Malta,No,85.56
+ID541543,Steven Kim,1972-02-03,53,"192 Simpson Hills, Birkirkara, Malta",Malta,Yes,93.31
+ID994135,James Taylor,1972-01-27,53,"93 Patricia Shoal, St. Julian's, Malta",Malta,No,101.72
+ID247443,Daniel Singh,1972-01-20,53,"154 Jennifer Loop Suite 545, New Connortown, CO 64287",Global,Yes,91.81
+ID502168,Melinda Shaw,1972-01-09,53,"95697 Newman Curve Suite 844, East William, NM 58368",Global,No,78.5
+ID743812,Kimberly Shaw,1972-01-01,53,"126 Cody Spurs, Mdina, Malta",Malta,No,41.37
+ID444116,Diane Johnson,1971-12-25,54,"75 Bradley Locks, St. Julian's, Malta",Malta,No,60.09
+ID752428,Jennifer Swanson,1971-12-19,54,"132 Jessica Pines, Mdina, Malta",Malta,No,91.38
+ID232767,Richard Wong,1971-12-18,54,"175 Nelson Fall, St. Julian's, Malta",Malta,No,47.81
+ID128816,Amanda Berry,1971-12-09,54,"185 Faith Rue, Mosta, Malta",Malta,No,42.92
+ID966368,Mariah Wright,1971-12-07,54,"114 Benjamin Tunnel, St. Julian's, Malta",Malta,No,73.0
+ID643471,Alexander Gay,1971-12-04,54,"85 Tina Garden, Birkirkara, Malta",Malta,Yes,65.1
+ID571477,Alexander Fisher,1971-11-11,54,"88 John Streets, Birkirkara, Malta",Malta,Yes,22.36
+ID265101,Cameron Little,1971-11-03,54,"104 Teresa Forks, Rabat, Malta",Malta,No,20.0
+ID966830,Emily Adams,1971-10-26,54,"54 Amanda Green, Rabat, Malta",Malta,No,75.02
+ID381965,Debra Jackson,1971-10-25,54,"2 Morgan Skyway, Mosta, Malta",Malta,No,98.82
+ID766228,Matthew Lee,1971-10-21,54,"100 Mccann Glens, Mdina, Malta",Malta,No,74.74
+ID677932,Jacob James,1971-10-21,54,"111 Patricia Springs Apt. 371, Lynnborough, AZ 88108",Global,No,77.98
+ID902811,Carrie Steele,1971-10-15,54,"85 Mcdonald Shoals, Mosta, Malta",Malta,No,86.39
+ID954501,Elizabeth Caldwell,1971-10-09,54,"92 Ashley Shore, Mdina, Malta",Malta,No,80.82
+ID826106,Brittany Skinner,1971-09-23,54,"26 Cassandra Ports, Valletta, Malta",Malta,Yes,91.95
+ID920312,Kerry Thompson,1971-09-17,54,"60 Cheryl Estates, Valletta, Malta",Malta,No,71.35
+ID487314,Chelsea Deleon,1971-09-11,54,"108 Martinez Unions, Sliema, Malta",Malta,No,28.75
+ID938729,Jennifer Garcia,1971-09-11,54,"176 Paula Drives, Mdina, Malta",Malta,No,102.99
+ID531413,David Murphy,1971-09-06,54,"137 William Ports, Sliema, Malta",Malta,Yes,101.41
+ID157058,Virginia Jackson,1971-08-29,54,"Unit 2481 Box 4705, DPO AE 60101",Global,No,98.73
+ID437728,Levi Byrd,1971-08-24,54,"7625 Keith Courts, Geraldtown, WA 88824",Global,No,94.3
+ID237415,Andrew Watkins,1971-08-23,54,"5 Cynthia Square, Valletta, Malta",Malta,No,115.68
+ID146615,William White,1971-08-22,54,"20 Michele Tunnel, Mosta, Malta",Malta,No,98.27
+ID203626,Scott Rhodes,1971-08-18,54,"38 Hill Highway, Rabat, Malta",Malta,No,67.53
+ID362789,Robert Wood,1971-07-30,54,"105 Kyle Spur, Mdina, Malta",Malta,Yes,30.28
+ID420994,Jessica Patel,1971-07-24,54,"82159 Medina River Apt. 538, Devinland, HI 22651",Global,No,88.41
+ID157392,John Suarez,1971-07-23,54,"22587 Donna Lane Apt. 793, Andradeside, MO 80165",Global,Yes,44.7
+ID479201,Bruce Miller MD,1971-07-18,54,"135 Burns Islands, Valletta, Malta",Malta,No,126.42
+ID913627,Robin Cole,1971-07-17,54,"137 Perez Rest, Mosta, Malta",Malta,No,70.35
+ID214091,Cindy Thornton,1971-06-27,54,"38 Carter Station, St. Julian's, Malta",Malta,No,76.81
+ID866713,Tyler Romero,1971-06-17,54,"89 Kyle Haven, Rabat, Malta",Malta,No,55.91
+ID279242,Brittany Powell,1971-05-13,54,"94 Meyers Mountains, Valletta, Malta",Malta,No,97.61
+ID849609,Nathan Day,1971-05-08,54,"140 William Meadows, Mosta, Malta",Malta,No,110.99
+ID132528,Brandi Harrington,1971-05-06,54,"873 Mike Lakes, Deannafurt, NY 54287",Global,No,28.4
+ID534804,Michael Johnson,1971-04-25,54,"8686 Russo Inlet, Lake Corytown, SC 24183",Global,Yes,60.18
+ID307414,Ricky Allen,1971-04-25,54,"76 Barrett Unions, St. Julian's, Malta",Malta,Yes,73.54
+ID331417,Matthew Williams,1971-04-16,54,"Unit 2332 Box 3230, DPO AP 39459",Global,No,92.91
+ID351804,Laurie Torres,1971-04-10,54,"47 Dustin Port, Rabat, Malta",Malta,No,96.57
+ID659167,Trevor Liu,1971-04-09,54,"199 Graham Light, Valletta, Malta",Malta,No,89.72
+ID263123,Angela Warren,1971-04-06,54,"124 Tyrone Mountain, Sliema, Malta",Malta,No,72.49
+ID916538,Michael Cook,1971-03-26,54,"142 Miller Parkways, Rabat, Malta",Malta,No,116.8
+ID757801,Kathleen Swanson,1971-03-20,54,"54085 Torres Crossroad Suite 362, Kathleenberg, CT 33124",Global,No,64.19
+ID295084,Anna Foster,1971-03-19,54,"83 Angela Extension, Birkirkara, Malta",Malta,No,27.61
+ID449330,Cameron Brown,1971-03-03,54,"837 James Keys, East Christopher, GA 76698",Global,Yes,63.26
+ID516262,William Taylor,1971-03-01,54,"67985 Gregory Roads Suite 298, South David, OH 36814",Global,No,92.79
+ID898542,Richard Pierce,1971-02-26,54,"137 Marshall Shore, Valletta, Malta",Malta,No,85.85
+ID541332,Kenneth Sanchez,1971-02-26,54,"154 Blake Mountains, Mosta, Malta",Malta,Yes,78.35
+ID982820,David Simmons,1971-02-16,54,"15 Caldwell Fall, St. Julian's, Malta",Malta,No,84.98
+ID588691,Wayne Mitchell,1971-01-18,54,"60 Fischer Parkways, Sliema, Malta",Malta,Yes,67.14
+ID790584,Scott Jackson,1971-01-16,54,"102 Steve Lake, St. Julian's, Malta",Malta,No,128.24
+ID421089,Joel Bryan,1971-01-10,54,"154 Cassandra Shore, St. Julian's, Malta",Malta,No,131.18
+ID577813,Nathaniel Tran,1971-01-08,54,"148 Price Curve, Mdina, Malta",Malta,No,113.67
+ID445338,Ian Scott,1971-01-04,54,"153 Jeremy Wells, Mdina, Malta",Malta,No,35.95
+ID855043,Samantha Miranda,1970-12-28,55,"141 Lisa Harbor, Sliema, Malta",Malta,No,82.07
+ID102847,Jennifer Solomon,1970-12-17,55,"9143 Jennifer Corners Suite 731, West Emilytown, CO 57496",Global,Yes,20.0
+ID717468,Mr. Joseph Kelly,1970-12-16,55,"65 Hogan Lake, Mosta, Malta",Malta,No,82.99
+ID217679,Dr. John Higgins,1970-12-06,55,"190 Evans Views, Mosta, Malta",Malta,Yes,23.39
+ID535103,Michael Price,1970-12-05,55,"182 Duncan Lodge, St. Julian's, Malta",Malta,No,70.31
+ID126931,Teresa Chaney,1970-12-03,55,"188 Wyatt Spur, Sliema, Malta",Malta,No,155.67
+ID838811,Debbie Davis,1970-11-20,55,"36 Mosley Motorway, Valletta, Malta",Malta,No,101.47
+ID513546,Michael Morales,1970-11-17,55,"174 Mcgee Port, Mdina, Malta",Malta,No,80.88
+ID272652,Ryan Medina,1970-11-13,55,"139 Joanne Alley, Valletta, Malta",Malta,No,100.19
+ID951066,Kathy Williams MD,1970-11-10,55,"49 Rodriguez Union, Mosta, Malta",Malta,No,105.43
+ID695104,Diane Jones,1970-11-09,55,"138 Erica Locks, St. Julian's, Malta",Malta,No,93.65
+ID910863,Daniel Baker,1970-10-27,55,"180 Dennis Valley, Mosta, Malta",Malta,Yes,98.21
+ID772500,Brett Walker,1970-10-27,55,"75236 Mcclure Well, Ginamouth, CO 44722",Global,Yes,83.18
+ID250956,Michelle Williams,1970-10-23,55,"129 Henderson Ridge, Valletta, Malta",Malta,No,117.84
+ID825922,John Pierce,1970-10-23,55,"22 Latoya Crossroad, Sliema, Malta",Malta,No,101.74
+ID860189,Mrs. Catherine Owen,1970-10-15,55,"2 Thomas Fields, Sliema, Malta",Malta,No,83.0
+ID710338,Amy Hanson,1970-10-10,55,"144 Smith Crescent, Birkirkara, Malta",Malta,No,87.76
+ID193062,Kaitlyn Ibarra,1970-08-28,55,"54 Omar Ville, Sliema, Malta",Malta,No,20.0
+ID499647,Scott Payne,1970-08-27,55,"81 Ortiz Wells, Valletta, Malta",Malta,No,93.08
+ID482267,Michael Reed,1970-08-26,55,"50 Harris Lights, Rabat, Malta",Malta,No,22.24
+ID407258,Taylor Kirby,1970-08-03,55,"147 Denise Dam, Rabat, Malta",Malta,Yes,66.72
+ID731804,Amy Steele,1970-07-29,55,"108 Gibson Knoll, Sliema, Malta",Malta,No,63.13
+ID484163,Dr. Peter Hernandez,1970-07-11,55,"63 Jennifer Walk, Valletta, Malta",Malta,No,57.75
+ID149415,Jeffrey Bowman,1970-06-22,55,"181 Brown Wells, Rabat, Malta",Malta,Yes,47.79
+ID322266,Patricia Green,1970-05-24,55,"52 Valdez Extensions, St. Julian's, Malta",Malta,No,70.73
+ID790768,David Baldwin,1970-05-17,55,"88 Riley Ways, Mdina, Malta",Malta,Yes,75.79
+ID518514,Jacob Mckinney,1970-05-16,55,"114 Adkins Falls, Mosta, Malta",Malta,No,104.49
+ID451414,Scott Wilson,1970-05-15,55,"145 Valentine Flats, Sliema, Malta",Malta,No,84.76
+ID163838,Tracie Diaz,1970-05-12,55,"49 Bradley Station, St. Julian's, Malta",Malta,No,118.15
+ID739648,Ryan Franklin,1970-05-04,55,"141 Flores Crossroad, Rabat, Malta",Malta,No,61.38
+ID693908,Katherine Washington,1970-04-26,55,"109 Victor Key, Birkirkara, Malta",Malta,No,101.72
+ID660528,Samantha Velasquez,1970-04-24,55,"65 Walton Extension, Sliema, Malta",Malta,Yes,34.97
+ID817088,Casey Rhodes,1970-04-19,55,"13 Courtney Mountain, Birkirkara, Malta",Malta,No,20.0
+ID685593,Todd Doyle,1970-04-08,55,"8 Cooper Track, Rabat, Malta",Malta,Yes,49.24
+ID640941,Daniel Roth,1970-03-28,55,"187 Hall Islands, St. Julian's, Malta",Malta,No,76.84
+ID233486,Courtney Miller,1970-03-12,55,"66 Amanda Union, Sliema, Malta",Malta,No,54.7
+ID299961,Nicholas Scott,1970-03-05,55,"71859 Julie Streets Apt. 774, North Dan, NM 70286",Global,No,55.63
+ID909356,James Ramos,1970-03-03,55,"176 Bill Passage, Sliema, Malta",Malta,No,35.36
+ID615304,Ryan Owen,1970-03-02,55,"2390 Middleton Hill Suite 554, West Angelahaven, AZ 39607",Global,No,20.0
+ID240526,Matthew Reynolds,1970-02-28,55,"173 Valdez Ports, East Sergiobury, MO 66142",Global,No,112.92
+ID806225,Melissa Moon,1970-02-04,55,"200 Garcia Landing, Mosta, Malta",Malta,No,173.66
+ID309931,Sharon Richmond,1970-02-01,55,"188 Hanson Ramp, Mosta, Malta",Malta,Yes,63.2
+ID586847,Debbie Anderson,1970-01-19,55,"200 Martinez Shores, St. Julian's, Malta",Malta,Yes,79.44
+ID298405,Jaclyn Lara,1970-01-06,55,"85 Rogers Trail, Mdina, Malta",Malta,No,68.48
+ID653086,Shawn Walker,1969-12-30,56,"196 Michael Stravenue, Sliema, Malta",Malta,No,89.34
+ID882355,Robert Washington,1969-12-30,56,"84 Robert Plains, Mdina, Malta",Malta,No,57.47
+ID182378,Kenneth Davis,1969-12-22,56,"166 Hayes Lakes, Laurafurt, NV 92743",Global,No,80.09
+ID829641,Margaret Alvarez,1969-12-20,56,"57 Vasquez Hills, Mdina, Malta",Malta,No,49.73
+ID408100,Daniel Griffith,1969-12-19,56,"69 Andersen Station, Birkirkara, Malta",Malta,No,41.63
+ID451653,Clinton Powers,1969-12-19,56,"80 Timothy Skyway, Valletta, Malta",Malta,No,80.19
+ID770732,Ellen Mckinney,1969-12-19,56,"153 Bowers Forks, Birkirkara, Malta",Malta,Yes,105.31
+ID495966,Jason Edwards,1969-12-19,56,"55 Derek Walk, Mdina, Malta",Malta,No,20.0
+ID565964,Mrs. Lauren Stevens,1969-12-17,56,"176 Gonzalez Shoal, Mosta, Malta",Malta,No,85.17
+ID460991,Darryl Floyd,1969-12-17,56,"58131 Waters Valleys, North Oscar, OH 07141",Global,No,69.75
+ID669720,Nicole Miller,1969-12-16,56,"137 Allison Roads, St. Julian's, Malta",Malta,Yes,114.78
+ID614815,Jennifer Young,1969-12-15,56,"54 Tonya Mountain, St. Julian's, Malta",Malta,No,96.13
+ID840656,Nathan Houston,1969-12-14,56,"194 Terri Tunnel, Mosta, Malta",Malta,No,115.51
+ID477868,Linda Bell,1969-12-11,56,"152 Sanchez Glens, St. Julian's, Malta",Malta,No,142.63
+ID726604,Lawrence Rhodes,1969-12-05,56,"71 Suarez Keys, St. Julian's, Malta",Malta,No,119.75
+ID602244,Emily Greene,1969-12-04,56,"136 Hill Shoals, St. Julian's, Malta",Malta,No,20.0
+ID586881,Emily Morrison,1969-12-03,56,"35075 Stephens Valley, Onealmouth, AZ 41119",Global,Yes,89.03
+ID405491,David Martin,1969-12-02,56,"PSC 2330, Box 9562, APO AA 29605",Global,No,145.05
+ID991581,Jeremy Gutierrez,1969-11-30,56,"51 Brandt Freeway, Mdina, Malta",Malta,Yes,44.09
+ID689413,Joshua Boyd,1969-11-28,56,"31 Allen Estate, Rabat, Malta",Malta,No,85.35
+ID961872,Rachael Olson,1969-11-28,56,"11 Berry Plaza, Birkirkara, Malta",Malta,No,77.31
+ID765544,Karen Williams,1969-11-27,56,"10 Jack Skyway, Mosta, Malta",Malta,No,78.09
+ID777419,Ms. Maria Hansen,1969-11-22,56,"136 Ryan Turnpike, Rabat, Malta",Malta,No,55.36
+ID614082,Sean Huffman,1969-11-20,56,"110 Jose Ville, Rabat, Malta",Malta,No,118.85
+ID445929,Susan Stanton,1969-11-19,56,"135 Chan Forest, Mosta, Malta",Malta,No,108.46
+ID181426,Jason Golden,1969-11-19,56,"32 Miller Rapid, St. Julian's, Malta",Malta,No,68.73
+ID633654,Angela Ballard,1969-11-16,56,"0383 Mcmillan Shores Suite 518, East Richardburgh, FL 74424",Global,Yes,55.09
+ID706245,David Wise,1969-11-15,56,"110 Michael Inlet, Birkirkara, Malta",Malta,Yes,79.29
+ID949766,Richard Jones,1969-11-14,56,"189 Wilkins Ways, Rabat, Malta",Malta,No,43.93
+ID779261,Nicole Bond,1969-11-13,56,"68 Nguyen Mountains, Rabat, Malta",Malta,No,96.31
+ID457674,John Osborne,1969-11-12,56,"2201 Nancy Port Apt. 788, Kelseytown, AK 90161",Global,No,58.57
+ID239051,Jessica Weiss,1969-11-12,56,"6 James Rapid, Mdina, Malta",Malta,No,94.46
+ID912244,Ian Smith,1969-11-11,56,"28 Joseph Junction, Rabat, Malta",Malta,No,51.72
+ID469949,James Snyder,1969-11-11,56,"134 Pacheco Inlet, Mdina, Malta",Malta,No,64.78
+ID226757,Kevin Farrell,1969-11-09,56,"98 Castro Orchard, St. Julian's, Malta",Malta,No,56.61
+ID589912,David Hardy,1969-11-08,56,"50 Kathy Extensions, Mdina, Malta",Malta,Yes,66.86
+ID342889,William Miller,1969-11-07,56,"155 Alvarado Inlet, St. Julian's, Malta",Malta,No,94.79
+ID403371,David Ray,1969-11-06,56,"59 Morris Village, Mdina, Malta",Malta,No,84.32
+ID889507,Kathryn Edwards,1969-11-06,56,"5834 Carl Burgs Apt. 562, New Russellstad, WI 93309",Global,No,72.89
+ID557451,Kiara Cardenas,1969-11-06,56,"67 Sarah Forest, St. Julian's, Malta",Malta,Yes,54.22
+ID983303,James Holt,1969-11-01,56,"0692 Flores Curve, West Christianburgh, PA 70944",Global,No,74.88
+ID412632,William Lewis,1969-10-31,56,"46 Torres Hills, Rabat, Malta",Malta,No,77.0
+ID496709,Susan Williams,1969-10-31,56,"186 Nicholas Mountain, Mosta, Malta",Malta,No,55.8
+ID316627,Aaron Henry,1969-10-27,56,"34 Steven Turnpike, Rabat, Malta",Malta,No,76.2
+ID346381,Timothy Reed,1969-10-27,56,"108 Sherri Greens, Mdina, Malta",Malta,No,73.25
+ID325886,Julie Shaw,1969-10-27,56,"143 Johnson Mill, Sliema, Malta",Malta,Yes,65.11
+ID434251,Christopher Wilson,1969-10-23,56,"136 Lester Burgs, Sliema, Malta",Malta,No,93.57
+ID287668,Emma Rivera,1969-10-22,56,"102 Huang View, St. Julian's, Malta",Malta,Yes,37.06
+ID344710,Noah Torres,1969-10-22,56,"USCGC Elliott, FPO AP 38093",Global,No,57.36
+ID925591,Stefanie Moore,1969-10-20,56,"183 Williams Forks, Mdina, Malta",Malta,No,71.32
+ID159294,Gordon Perez,1969-10-19,56,"98 Vargas Neck, Mosta, Malta",Malta,No,20.0
+ID845656,David Hill,1969-10-17,56,"21 Farrell Ports, St. Julian's, Malta",Malta,No,92.59
+ID682453,Brianna Jordan,1969-10-16,56,"154 Garcia Inlet, Mdina, Malta",Malta,No,56.93
+ID111640,Mike Jones,1969-10-14,56,"187 Erika Villages, Birkirkara, Malta",Malta,No,63.53
+ID899838,Vanessa Brown,1969-10-10,56,"193 Valerie Rest, Rabat, Malta",Malta,No,72.13
+ID475837,Monica Williams,1969-10-04,56,"175 White Roads, Mdina, Malta",Malta,Yes,57.95
+ID193290,Barbara Bryant,1969-10-04,56,"134 Mark Stream, Sliema, Malta",Malta,Yes,59.35
+ID764503,Elizabeth Ruiz,1969-09-29,56,"165 Sanchez Springs, Birkirkara, Malta",Malta,No,60.38
+ID822598,Mr. Sergio Patrick,1969-09-26,56,"186 Davenport Throughway, Birkirkara, Malta",Malta,No,70.8
+ID455592,Richard Lee,1969-09-25,56,"136 Estrada Mountain, Mdina, Malta",Malta,No,73.42
+ID595517,Robert Bautista,1969-09-25,56,"148 Bryan Island, Rabat, Malta",Malta,No,92.84
+ID547994,Casey Patterson,1969-09-23,56,"16 Steven Views, St. Julian's, Malta",Malta,No,66.45
+ID260594,Dr. Gabriel Garcia Jr.,1969-09-22,56,"128 Ryan Fork, St. Julian's, Malta",Malta,No,68.42
+ID898204,Christopher Cantu,1969-09-20,56,"176 Gerald Flats, Rabat, Malta",Malta,No,106.36
+ID679551,Shaun Rice,1969-09-20,56,"189 Miller Grove, St. Julian's, Malta",Malta,Yes,80.0
+ID367360,Dylan Carson,1969-09-19,56,"106 Emily Groves, Rabat, Malta",Malta,No,103.56
+ID236331,Mark Jackson,1969-09-19,56,"156 Marshall Extensions, Sliema, Malta",Malta,No,49.58
+ID894725,Richard Jones,1969-09-17,56,"59 Thomas Loop, Sliema, Malta",Malta,No,57.02
+ID270136,Brianna Bautista,1969-09-17,56,"81 Hall Points, Sliema, Malta",Malta,Yes,72.01
+ID255850,Brian Stephens,1969-09-17,56,"96 Reeves Field, Valletta, Malta",Malta,No,118.04
+ID615130,Annette Peterson DDS,1969-09-17,56,"95 Jose Groves, Rabat, Malta",Malta,No,102.13
+ID681724,Anna Davis,1969-09-14,56,"80 Brenda Underpass, Birkirkara, Malta",Malta,No,93.57
+ID461893,Adriana Alvarez,1969-09-13,56,"53 Monica Ford, Mosta, Malta",Malta,No,40.77
+ID834498,Terry Reed,1969-09-11,56,"82 Christopher Fort, Valletta, Malta",Malta,No,84.86
+ID640282,Kaylee Byrd,1969-09-09,56,"41 Peggy Hill, Mosta, Malta",Malta,Yes,86.01
+ID500660,Christopher Moore,1969-09-08,56,"110 Julian Coves, Mdina, Malta",Malta,No,29.19
+ID971585,Amanda Johnson,1969-09-08,56,"59 Christopher Trafficway, Valletta, Malta",Malta,Yes,83.14
+ID387001,Ryan Garcia,1969-09-07,56,"27064 Nathan Burg, East Scottborough, MI 12800",Global,No,31.86
+ID625933,Dr. Christopher Lin,1969-09-06,56,"80627 Ashley Ports Suite 645, West Samantha, HI 06696",Global,No,81.12
+ID647235,Denise Zuniga,1969-09-05,56,"Unit 0681 Box 8000, DPO AE 68016",Malta,No,124.45
+ID672621,Donna Hawkins,1969-09-04,56,"66 Carolyn Landing, Mosta, Malta",Malta,No,36.99
+ID922957,Gabrielle Shields,1969-09-02,56,"36836 Sullivan Underpass Suite 876, Williamville, SC 06394",Global,No,56.3
+ID640896,Ashley Moore,1969-08-30,56,"124 Hudson Crest, Sliema, Malta",Malta,No,82.19
+ID580781,Eric Murray,1969-08-26,56,"152 Skinner Grove, St. Julian's, Malta",Malta,No,85.47
+ID380811,Brian Perez,1969-08-25,56,"26 Robin Haven, Birkirkara, Malta",Malta,Yes,72.56
+ID954923,Tammy Miller,1969-08-25,56,"29 Olson Walks, Rabat, Malta",Malta,Yes,142.7
+ID282890,Kelsey Hernandez,1969-08-24,56,"83 Paul Ridges, Rabat, Malta",Malta,No,73.52
+ID664796,Stephen Todd,1969-08-24,56,"2 Thomas Estates, Sliema, Malta",Malta,No,76.27
+ID906034,Daniel Lewis,1969-08-22,56,"3747 Lewis Isle, Carlosmouth, IA 85909",Global,No,84.53
+ID456067,Joel Perry,1969-08-20,56,"86 Kelly Fords, St. Julian's, Malta",Malta,No,126.0
+ID121419,Paige Stanley,1969-08-14,56,"200 Moore Valley, Mdina, Malta",Malta,No,54.2
+ID494180,Sarah Johnson,1969-08-14,56,"47 Walker Course, Valletta, Malta",Malta,No,59.25
+ID891480,Roberto Smith,1969-08-14,56,"123 Thomas Drives, Sliema, Malta",Malta,No,133.95
+ID628141,Brent Hernandez,1969-08-13,56,"35 Burgess Trace, Mdina, Malta",Malta,Yes,100.4
+ID377763,Dustin Stokes,1969-08-12,56,"6 Townsend Vista, Valletta, Malta",Malta,No,100.19
+ID632558,Mary Rodriguez,1969-08-12,56,"129 Kelsey Stravenue, Birkirkara, Malta",Malta,No,139.82
+ID420079,Christopher Taylor II,1969-08-10,56,"33 Lopez Pine, Rabat, Malta",Malta,No,20.0
+ID517614,Jason Rush,1969-08-06,56,"54 Acosta Street, Valletta, Malta",Malta,Yes,64.14
+ID515742,Jason Wood,1969-08-03,56,"177 Misty Lane, Mdina, Malta",Malta,No,94.97
+ID809773,Courtney Green,1969-08-03,56,"67105 Jonathan Squares Apt. 040, North Jennifer, VT 39796",Global,No,110.41
+ID817705,Madison Wheeler PhD,1969-08-02,56,"29 Bonnie Roads, Mdina, Malta",Malta,No,68.96
+ID204198,Peter Scott,1969-07-31,56,"121 Rivera Walks, Mdina, Malta",Malta,No,53.53
+ID700296,Brittany Valdez,1969-07-29,56,"169 Mitchell Roads, Rabat, Malta",Malta,No,92.96
+ID777225,Traci Lopez,1969-07-26,56,"143 Jessica Canyon, Mdina, Malta",Malta,Yes,121.04
+ID594767,Jason Hill,1969-07-25,56,"64 Ashlee Rest, Mdina, Malta",Malta,No,87.41
+ID548316,Nicholas Valdez,1969-07-25,56,"168 Fernando Terrace, St. Julian's, Malta",Malta,Yes,79.41
+ID735194,Michael Mitchell,1969-07-23,56,"14 Douglas Via, Mdina, Malta",Malta,No,78.32
+ID229102,Heather Dean,1969-07-22,56,"57 Young Walks, Mdina, Malta",Malta,No,127.73
+ID371135,Lisa Ortiz,1969-07-22,56,"159 Flores Heights, Mdina, Malta",Malta,No,90.61
+ID557552,Aaron Chavez,1969-07-20,56,"125 Joseph Rapids, Rabat, Malta",Malta,No,152.65
+ID544873,Andrew Davis,1969-07-19,56,"166 Gilbert Village, Mdina, Malta",Malta,No,87.8
+ID805254,Vickie Medina,1969-07-17,56,"175 Hopkins Cape, Birkirkara, Malta",Malta,No,81.26
+ID826559,Mike Smith,1969-07-15,56,"35 Reeves Junctions, Rabat, Malta",Malta,No,66.62
+ID863176,Kimberly Moore,1969-07-14,56,"135 Jamie Locks, Sliema, Malta",Malta,Yes,139.01
+ID513749,Megan Williams,1969-07-14,56,"204 Brooke Forest Suite 149, Romanport, AL 55721",Global,Yes,102.03
+ID753125,Geoffrey Davies,1969-07-13,56,"48 Amy Views, Sliema, Malta",Malta,No,99.07
+ID821702,Robert Silva,1969-07-13,56,"151 Gutierrez Way, Sliema, Malta",Malta,No,40.64
+ID369166,William Johnson,1969-07-12,56,"69 Charles Estate, St. Julian's, Malta",Malta,No,67.06
+ID863632,Jose Cohen,1969-07-08,56,"140 Timothy Ranch, East Adrienneview, WY 54212",Global,No,93.51
+ID193178,Adam Franklin,1969-07-07,56,"4066 Julia Underpass Apt. 687, North Mitchellland, WY 69827",Global,No,65.46
+ID727939,Amanda Burnett,1969-07-07,56,"153 Samantha Vista, Birkirkara, Malta",Malta,No,58.19
+ID562787,Steven Smith,1969-07-07,56,"135 Brett Extension, Rabat, Malta",Malta,No,82.64
+ID367539,Michael Frye DVM,1969-07-06,56,"57 Rebecca Radial, Mosta, Malta",Malta,Yes,100.89
+ID766073,Robin Garrett,1969-07-05,56,"7 Patrick Spring, Birkirkara, Malta",Malta,No,122.94
+ID921104,Troy Wilson,1969-07-03,56,"1 Jose Inlet, Mosta, Malta",Malta,No,66.34
+ID393219,Curtis Boyd,1969-06-30,56,"464 Cohen Pines Suite 779, Port Amanda, ID 87252",Global,No,69.43
+ID158804,Lindsay Gilbert,1969-06-29,56,"145 Judy Rue, St. Julian's, Malta",Malta,Yes,67.1
+ID949142,Stephen Ware,1969-06-28,56,"191 Judith Point, Sliema, Malta",Malta,No,124.92
+ID644962,Mary Allen,1969-06-27,56,"8 Flowers Shoals, Mosta, Malta",Malta,No,129.18
+ID831468,Sylvia Welch,1969-06-27,56,"196 Adams Way, Mdina, Malta",Malta,No,104.97
+ID829754,Ashley Butler,1969-06-19,56,"429 May Green Suite 089, North Brendan, CO 22703",Global,No,102.4
+ID740762,Katherine Alvarez,1969-06-17,56,"85 Bennett Tunnel, Mosta, Malta",Malta,No,61.14
+ID249829,Rodney Brewer,1969-06-15,56,"9 Kevin Shoals, Mosta, Malta",Malta,Yes,47.24
+ID868834,Deanna Molina,1969-06-13,56,"77301 Newman Overpass Suite 893, East Kathy, GA 83006",Global,No,35.19
+ID195062,Jessica Walker,1969-06-13,56,"112 Thomas Locks, St. Julian's, Malta",Malta,Yes,58.39
+ID171470,Jamie White,1969-06-11,56,"184 Prince Mountains, Mdina, Malta",Malta,No,70.02
+ID812701,Sarah Ferguson,1969-06-10,56,"61 Jimenez Course, Mosta, Malta",Malta,No,87.46
+ID744840,Vanessa Cox,1969-06-10,56,"34 Joseph Wells, Birkirkara, Malta",Malta,No,127.04
+ID817968,Brittany Kim,1969-06-10,56,"8000 Johnson Neck, Andreafort, MN 66005",Global,No,89.14
+ID602452,Benjamin Mathews,1969-06-08,56,"42 Sanders Land, Mosta, Malta",Malta,No,67.21
+ID109315,Adam Doyle,1969-06-07,56,"30 Jones Orchard, Birkirkara, Malta",Malta,No,64.58
+ID142728,Russell Guerrero,1969-06-07,56,"17724 Lynn Square, Lake Debbiehaven, OR 24538",Global,No,125.58
+ID604895,Daniel Taylor,1969-06-06,56,"52 Bean Station, Mosta, Malta",Malta,Yes,53.41
+ID859825,Cindy Stafford,1969-06-06,56,"68924 Nathan Isle, South Peter, AR 47203",Global,Yes,102.1
+ID597653,Kenneth Rhodes,1969-06-06,56,"162 King Rest, Mosta, Malta",Malta,No,87.02
+ID286853,Tracy Young,1969-06-04,56,"183 Robert Light, Mdina, Malta",Malta,No,106.2
+ID610602,Donna Hughes,1969-05-31,56,"148 Kenneth Greens, Sliema, Malta",Malta,No,66.19
+ID521341,Mrs. Jennifer Turner,1969-05-30,56,"189 Samantha Run, Mosta, Malta",Malta,No,125.34
+ID245685,Todd Edwards,1969-05-30,56,"176 Osborn Hill, St. Julian's, Malta",Malta,No,63.95
+ID221203,Kayla Kennedy,1969-05-26,56,"13 Benitez Drive, Mdina, Malta",Malta,No,74.77
+ID693403,Jeffrey Weeks,1969-05-24,56,"62193 Michael Forges Suite 066, Sarahstad, VT 58409",Global,No,68.97
+ID246299,Frank Fowler,1969-05-24,56,"125 Ashley Crest, Valletta, Malta",Malta,Yes,90.06
+ID795635,Adrian Martin,1969-05-23,56,"955 Zachary Streets Apt. 203, Jasonburgh, CA 28279",Global,No,64.34
+ID534342,Courtney Miller,1969-05-20,56,"20 Thomas Plains, Birkirkara, Malta",Malta,No,77.34
+ID497978,Jennifer Hendrix,1969-05-18,56,"187 Erica Mission, Sliema, Malta",Malta,No,77.2
+ID357030,Michael Gray,1969-05-16,56,"75 Summers Lane, Sliema, Malta",Malta,Yes,118.72
+ID406745,Wanda Koch,1969-05-12,56,"41 Thomas Route, Sliema, Malta",Malta,No,124.07
+ID731785,Brooke Carey,1969-05-10,56,"104 Olivia Junctions, Mdina, Malta",Malta,No,53.09
+ID849248,Jenny Doyle,1969-05-10,56,"184 Luis Via, Sliema, Malta",Malta,No,107.7
+ID225278,Danielle Wood,1969-05-09,56,"184 Richard Crossroad, Rabat, Malta",Malta,No,89.12
+ID173058,Deborah Rodriguez,1969-05-09,56,"23 Richard Walk, Mosta, Malta",Malta,No,58.78
+ID399283,Alison Mueller,1969-05-07,56,"138 Cheryl Throughway, Mosta, Malta",Malta,Yes,71.31
+ID191737,Heidi Powell,1969-05-07,56,"146 Bryan Ports, Mosta, Malta",Malta,No,79.46
+ID166620,Tracy Park,1969-05-06,56,"65 Patricia Meadows, Mosta, Malta",Malta,Yes,23.38
+ID809192,Christina Fitzgerald,1969-05-05,56,"8 Lopez Throughway, Sliema, Malta",Malta,No,93.06
+ID294623,Lisa Jenkins,1969-05-04,56,"128 Lutz Keys, South Brandy, NV 45737",Global,No,58.66
+ID100587,Audrey Dunn,1969-05-03,56,"83 Catherine Port, St. Julian's, Malta",Malta,No,61.83
+ID611708,Jason Cohen,1969-05-01,56,"153 Holt Rapid, Sliema, Malta",Malta,No,121.87
+ID971371,Brittney Barry,1969-04-30,56,"179 Jessica Estates, Birkirkara, Malta",Malta,No,69.9
+ID310153,Bryan Brown,1969-04-29,56,"191 Gutierrez Groves, Mosta, Malta",Malta,No,75.94
+ID336566,Dale Lawrence,1969-04-27,56,"134 Morris Plains, Rabat, Malta",Malta,No,75.11
+ID517057,Dalton Gomez,1969-04-25,56,"8 Melissa Key, Birkirkara, Malta",Malta,Yes,54.8
+ID639496,Hannah Nixon,1969-04-25,56,"572 Wise Vista Suite 124, East Bobby, IN 87139",Global,Yes,113.45
+ID386205,Debra Gibbs,1969-04-22,56,"108 Cynthia Estate, St. Julian's, Malta",Malta,No,86.76
+ID309888,Regina Wilkins,1969-04-21,56,"52 Joseph Ranch, Valletta, Malta",Malta,No,76.86
+ID250920,Jennifer Johnson,1969-04-21,56,"77 Rush Key, Mosta, Malta",Malta,No,52.26
+ID914371,Thomas Velez,1969-04-20,56,"19 Norman Valleys, Mosta, Malta",Malta,No,149.89
+ID879332,Stephanie Hernandez,1969-04-19,56,"83 Rose Alley, Sliema, Malta",Malta,No,116.61
+ID810045,Christopher Manning,1969-04-15,56,"149 Kristina Lane, Sliema, Malta",Malta,No,98.9
+ID339818,Donna Gross,1969-04-12,56,"723 Alvarez Course Apt. 616, Leemouth, OK 37099",Global,No,53.92
+ID484406,Henry Tate,1969-04-10,56,"152 Dean Cove, Mdina, Malta",Malta,Yes,38.02
+ID838571,Tiffany Wilson,1969-04-08,56,"179 Madison Island, Valletta, Malta",Malta,No,99.35
+ID569814,Nicole Johnston,1969-04-05,56,"963 Leah Points, Cynthiaville, LA 63081",Global,No,66.76
+ID577068,Thomas Price,1969-04-05,56,"174 Lori Parks, Mdina, Malta",Malta,No,63.52
+ID101142,Catherine Meyers,1969-04-03,56,"57 Mitchell Manor, Rabat, Malta",Malta,Yes,61.36
+ID399178,Stephen Diaz,1969-03-30,56,"65 Nancy Canyon, Mdina, Malta",Malta,No,66.27
+ID554415,Robert Huff,1969-03-28,56,"127 Torres Courts, Birkirkara, Malta",Malta,No,89.79
+ID166794,Allison Davidson,1969-03-28,56,"112 Pennington Trail, Sliema, Malta",Malta,No,136.33
+ID341298,Jordan Jones,1969-03-27,56,"111 Jones Alley, Sliema, Malta",Malta,No,44.96
+ID391847,Dr. James Hodges MD,1969-03-26,56,"14 Ramirez Cliffs, Sliema, Malta",Malta,No,93.42
+ID892520,Amber Adams,1969-03-24,56,"141 Nelson Hollow, St. Julian's, Malta",Malta,Yes,81.84
+ID378955,Tammy Hawkins,1969-03-21,56,"97 Michael Ville, Rabat, Malta",Malta,No,116.69
+ID417525,Steven Fox,1969-03-19,56,"52 Robin Bypass, Sliema, Malta",Malta,Yes,98.32
+ID870445,Taylor Reyes,1969-03-19,56,"88 Fuentes Turnpike, Birkirkara, Malta",Malta,No,106.51
+ID772095,Barbara Cooley,1969-03-16,56,"116 Davis Course, Mosta, Malta",Malta,No,72.5
+ID902690,Kathy Ramirez,1969-03-16,56,"31 Kimberly Fall, Mosta, Malta",Malta,No,38.6
+ID344949,Paige Velez,1969-03-16,56,"186 Michelle Locks, Rabat, Malta",Malta,No,83.71
+ID504143,Henry Sanchez,1969-03-13,56,"150 Miller Square, Mosta, Malta",Malta,No,30.89
+ID829845,Miguel Jones,1969-03-13,56,"127 Frederick Squares, Rabat, Malta",Malta,No,79.92
+ID503807,Laura Chase,1969-03-12,56,"197 Michael Viaduct, Valletta, Malta",Malta,No,83.11
+ID437497,Jessica Harris,1969-03-11,56,"135 Rachel Ville, Valletta, Malta",Malta,Yes,109.92
+ID510169,Steven Woodward,1969-03-09,56,"114 Darlene Passage, Sliema, Malta",Malta,Yes,45.59
+ID605245,Laura Nelson,1969-03-09,56,"12 Ryan Ford, Valletta, Malta",Malta,No,41.25
+ID653902,Kimberly Warner,1969-03-07,56,"3 Lydia Parkways, Valletta, Malta",Malta,No,57.44
+ID175308,Jason Hood,1969-03-03,56,"21 Brooks Harbor, Mosta, Malta",Malta,No,99.07
+ID432281,Teresa Ortiz,1969-03-01,56,"47905 Morales Station, Port Stacy, RI 29969",Global,No,85.65
+ID880786,Christine Kim,1969-03-01,56,"44 Hubbard Haven, Birkirkara, Malta",Malta,No,51.84
+ID296064,Tyler Smith,1969-02-26,56,"52 Lewis Court, Mosta, Malta",Malta,No,69.48
+ID728545,Tanya Harris,1969-02-26,56,"175 Reyes Shore, Sliema, Malta",Malta,No,81.19
+ID570096,Stephanie Spears,1969-02-24,56,"87 Graham Shoal, Sliema, Malta",Malta,Yes,109.35
+ID208684,Lorraine Harris,1969-02-24,56,"105 Avila Rue, Mdina, Malta",Malta,No,63.17
+ID567949,Dana Wheeler,1969-02-22,56,"19160 Tapia Parkway Apt. 185, North Staceychester, IA 27620",Global,No,89.78
+ID468951,Caleb Grant,1969-02-21,56,"5693 Gould Wall, New Michaelhaven, CO 40681",Global,No,80.44
+ID499130,Aaron Gonzalez,1969-02-21,56,"86 Brown Spurs, Birkirkara, Malta",Malta,Yes,110.15
+ID668861,Craig Hamilton,1969-02-21,56,"7 Barron Highway, Rabat, Malta",Malta,No,76.11
+ID562344,Brent Flores,1969-02-18,56,"155 Howe Island, Rabat, Malta",Malta,No,99.62
+ID970662,Kevin Warren,1969-02-14,56,"94 Carson Junction, Rabat, Malta",Malta,No,83.97
+ID820663,Sarah Kelly,1969-02-13,56,"175 Samuel Centers, Valletta, Malta",Malta,No,93.32
+ID784626,Benjamin Boyd,1969-02-10,56,"60 Burton Path, Mosta, Malta",Malta,No,57.76
+ID135098,Alan Johnson,1969-02-10,56,"181 Mcfarland Ports, Rabat, Malta",Malta,Yes,71.94
+ID568567,Crystal Diaz,1969-02-08,56,"42 Justin Cliff, Birkirkara, Malta",Malta,No,55.44
+ID972246,Steven Jackson,1969-02-08,56,"187 Morton Mills, Mdina, Malta",Malta,Yes,75.93
+ID693200,Christy Burns,1969-02-07,56,"294 John Spring Suite 710, Melissabury, HI 56322",Global,No,84.78
+ID570580,Tyler Parker,1969-02-06,56,"61 Renee Squares, Mosta, Malta",Malta,No,71.2
+ID611067,Hunter Mccarty,1969-02-06,56,"51 Weaver Mews, Rabat, Malta",Malta,No,70.14
+ID828979,Dr. Sheena Stone,1969-02-05,56,"143 Sutton Plaza, Mosta, Malta",Malta,No,94.83
+ID526091,Kevin Harris,1969-02-05,56,"27922 Melissa Roads, Bradleyfort, SD 39219",Global,No,97.52
+ID201973,Beverly Reyes,1969-02-05,56,"188 Johnson Extensions, Sliema, Malta",Malta,No,84.8
+ID770382,Michael Watson,1969-02-04,56,"144 Jessica Bypass, Sliema, Malta",Malta,No,73.23
+ID253351,Brady Rodriguez,1969-02-02,56,"187 Kimberly Valleys, Mosta, Malta",Malta,Yes,90.08
+ID787190,Darrell Mason,1969-02-02,56,"44555 Nicole Park Apt. 974, Owenchester, MA 25816",Global,Yes,99.62
+ID372353,Heather Rodriguez,1969-02-02,56,"59 Briggs Extensions, St. Julian's, Malta",Malta,No,86.86
+ID162324,Ariana Stein,1969-02-01,56,"59 Jamie Drives, Sliema, Malta",Malta,No,38.04
+ID295016,Christine Sampson,1969-01-30,56,"63 Campbell Mount, Birkirkara, Malta",Malta,No,52.13
+ID367206,Oscar Parrish,1969-01-28,56,"170 Shelley Lane, Sliema, Malta",Malta,No,118.39
+ID508423,Monique Thomas,1969-01-26,56,"3122 Carol Glen Apt. 074, Sarahhaven, NM 77127",Global,No,143.54
+ID419132,Kimberly Navarro,1969-01-25,56,"152 Scott Pike, St. Julian's, Malta",Malta,No,73.39
+ID122596,Sarah Smith,1969-01-24,56,"84 Meredith Courts, Valletta, Malta",Malta,No,65.85
+ID322152,Michael Miller,1969-01-23,56,"38 Harper Isle, Valletta, Malta",Malta,Yes,66.68
+ID842313,Wesley Bryant,1969-01-20,56,"52 Johns Street, Rabat, Malta",Malta,No,106.23
+ID517683,Kara Medina,1969-01-19,56,"108 Eric Cliffs, Birkirkara, Malta",Malta,No,43.54
+ID597412,Martin Jackson,1969-01-17,56,"117 Brennan Curve, Birkirkara, Malta",Malta,No,102.94
+ID906123,Ricardo Phillips,1969-01-15,56,"13 Amber Turnpike, St. Julian's, Malta",Malta,Yes,27.65
+ID660407,Jennifer Gonzales,1969-01-12,56,"181 Dylan Isle, Rabat, Malta",Malta,No,107.43
+ID127021,David Blackwell,1969-01-11,56,"190 Nash Knoll, Valletta, Malta",Malta,No,100.76
+ID766779,Katherine Stephens,1969-01-09,56,"81 Jenna Islands, Birkirkara, Malta",Malta,No,87.99
+ID605744,Ricardo Gutierrez,1969-01-09,56,"99 Williamson Fords, Mdina, Malta",Malta,No,48.79
+ID386137,Michael Scott,1969-01-07,56,"8 Frank Heights, Rabat, Malta",Malta,No,37.99
+ID383515,Lynn Phillips,1969-01-03,56,"48 Robin Harbors, Valletta, Malta",Malta,Yes,65.0
+ID784384,Stephanie Sullivan,1969-01-02,56,"54 Meyer Lake, Birkirkara, Malta",Malta,No,48.9
+ID144488,Tony Petty,1969-01-01,56,"110 Robinson Plains, Sliema, Malta",Malta,Yes,112.52
+ID255401,Samantha Benson,1969-01-01,56,"23 Paul Parkway, Mosta, Malta",Malta,No,92.85
+ID499076,Jason Ferguson,1969-01-01,56,"145 Laura Dam, Rabat, Malta",Malta,No,103.5
